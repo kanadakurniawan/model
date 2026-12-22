@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T13:29:45.750Z",
+  "fetchedAt": "2026-12-22T22:44:14.623Z",
   "source": "https://openrouter.ai/api/v1/models",
   "models": [
     {
@@ -89,7 +89,7 @@
         "taskScores": {},
         "scores": {
           "top": 73.5,
-          "weekly": 93.841,
+          "weekly": 92.559,
           "leaderboard": 45.5,
           "coding": 65,
           "vision": 0,
@@ -161,6 +161,193 @@
           "/api/v1/completions",
           "/api/v1/messages",
           "/api/v1/responses"
+        ],
+        "benchmarks": {
+          "design_arena": [],
+          "artificial_analysis": {
+            "intelligence_index": 65,
+            "coding_index": null,
+            "agentic_index": null,
+            "finance_and_accounting_index": 70,
+            "strategy_and_ops_index": 74,
+            "legal_index": 69,
+            "healthcare_and_medical_index": 70,
+            "engineering_index": 69,
+            "economics_index": 69,
+            "cyber_index": null,
+            "openness_index": null,
+            "multilingual_index": null,
+            "decision_index": null,
+            "coding_agent_index": 60
+          }
+        },
+        "reasoning": {
+          "mandatory": true,
+          "supported_efforts": [
+            "max",
+            "xhigh",
+            "high",
+            "medium",
+            "low"
+          ],
+          "default_effort": "medium"
+        }
+      }
+    },
+    {
+      "id": "anthropic/claude-opus-5.6:batch",
+      "slug": "anthropic-claude-opus-5-6-batch",
+      "canonical_slug": "anthropic/claude-opus-5.6-20261221",
+      "hugging_face_id": null,
+      "name": "Anthropic: Claude Opus 5.6 (batch)",
+      "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,...",
+      "created": 1797877359,
+      "context_length": 1000000,
+      "modality": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "pricing": {
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "input_cache_read": "0.0000001",
+        "input_cache_write": "0.0000025"
+      },
+      "isFree": false,
+      "topProvider": {
+        "context_length": 1000000,
+        "max_completion_tokens": 128000,
+        "is_moderated": true
+      },
+      "architecture": {
+        "modality": "text+image+file->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "file"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Claude",
+        "instruct_type": null
+      },
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ],
+      "benchmarks": {
+        "design_arena": [],
+        "artificial_analysis": {
+          "intelligence_index": 65,
+          "coding_index": null,
+          "agentic_index": null,
+          "finance_and_accounting_index": 70,
+          "strategy_and_ops_index": 74,
+          "legal_index": 69,
+          "healthcare_and_medical_index": 70,
+          "engineering_index": 69,
+          "economics_index": 69,
+          "cyber_index": null,
+          "openness_index": null,
+          "multilingual_index": null,
+          "decision_index": null,
+          "coding_agent_index": 60
+        }
+      },
+      "knowledge_cutoff": null,
+      "rank": {
+        "arenaElo": null,
+        "arenaBestRank": null,
+        "arenaBestCategory": null,
+        "arenaBestRankValue": null,
+        "aaIntelligence": 65,
+        "aaCoding": null,
+        "aaAgentic": null,
+        "taskScores": {},
+        "scores": {
+          "top": 73.5,
+          "weekly": 94.064,
+          "leaderboard": 45.5,
+          "coding": 65,
+          "vision": 0,
+          "reasoning": 65,
+          "chat": 80,
+          "math": 0,
+          "instruction": 0,
+          "aider": 0
+        }
+      },
+      "raw": {
+        "id": "anthropic/claude-opus-5.6:batch",
+        "canonical_slug": "anthropic/claude-opus-5.6-20261221",
+        "hugging_face_id": null,
+        "is_open_weight": false,
+        "name": "Anthropic: Claude Opus 5.6 (batch)",
+        "created": 1797877359,
+        "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding,...",
+        "context_length": 1000000,
+        "architecture": {
+          "modality": "text+image+file->text",
+          "input_modalities": [
+            "text",
+            "image",
+            "file"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Claude",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0.000002",
+          "completion": "0.00001",
+          "web_search": "0.01",
+          "input_cache_read": "0.0000001",
+          "input_cache_write": "0.0000025",
+          "input_cache_write_1h": "0.000004"
+        },
+        "top_provider": {
+          "context_length": 1000000,
+          "max_completion_tokens": 128000,
+          "is_moderated": true
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "include_reasoning",
+          "max_tokens",
+          "reasoning",
+          "reasoning_effort",
+          "response_format",
+          "stop",
+          "structured_outputs",
+          "tool_choice",
+          "tools",
+          "verbosity"
+        ],
+        "default_parameters": {},
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/anthropic/claude-opus-5.6-20261221/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/batches"
         ],
         "benchmarks": {
           "design_arena": [],
@@ -281,7 +468,7 @@
         "taskScores": {},
         "scores": {
           "top": 71.7,
-          "weekly": 92.946,
+          "weekly": 91.664,
           "leaderboard": 41.3,
           "coding": 59,
           "vision": 0,
@@ -353,6 +540,193 @@
           "/api/v1/completions",
           "/api/v1/messages",
           "/api/v1/responses"
+        ],
+        "benchmarks": {
+          "design_arena": [],
+          "artificial_analysis": {
+            "intelligence_index": 59,
+            "coding_index": null,
+            "agentic_index": null,
+            "finance_and_accounting_index": 67,
+            "strategy_and_ops_index": 68,
+            "legal_index": 64,
+            "healthcare_and_medical_index": 63,
+            "engineering_index": 63,
+            "economics_index": 64,
+            "cyber_index": null,
+            "openness_index": null,
+            "multilingual_index": null,
+            "decision_index": null,
+            "coding_agent_index": 57
+          }
+        },
+        "reasoning": {
+          "mandatory": true,
+          "supported_efforts": [
+            "max",
+            "xhigh",
+            "high",
+            "medium",
+            "low"
+          ],
+          "default_effort": "medium"
+        }
+      }
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6:batch",
+      "slug": "anthropic-claude-sonnet-5-6-batch",
+      "canonical_slug": "anthropic/claude-sonnet-5.6-20261221",
+      "hugging_face_id": null,
+      "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+      "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent...",
+      "created": 1797877358,
+      "context_length": 1000000,
+      "modality": {
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "pricing": {
+        "prompt": "0.000001",
+        "completion": "0.000005",
+        "input_cache_read": "0.00000005",
+        "input_cache_write": "0.00000125"
+      },
+      "isFree": false,
+      "topProvider": {
+        "context_length": 1000000,
+        "max_completion_tokens": 128000,
+        "is_moderated": true
+      },
+      "architecture": {
+        "modality": "text+image+file->text",
+        "input_modalities": [
+          "text",
+          "image",
+          "file"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Claude",
+        "instruct_type": null
+      },
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ],
+      "benchmarks": {
+        "design_arena": [],
+        "artificial_analysis": {
+          "intelligence_index": 59,
+          "coding_index": null,
+          "agentic_index": null,
+          "finance_and_accounting_index": 67,
+          "strategy_and_ops_index": 68,
+          "legal_index": 64,
+          "healthcare_and_medical_index": 63,
+          "engineering_index": 63,
+          "economics_index": 64,
+          "cyber_index": null,
+          "openness_index": null,
+          "multilingual_index": null,
+          "decision_index": null,
+          "coding_agent_index": 57
+        }
+      },
+      "knowledge_cutoff": null,
+      "rank": {
+        "arenaElo": null,
+        "arenaBestRank": null,
+        "arenaBestCategory": null,
+        "arenaBestRankValue": null,
+        "aaIntelligence": 59,
+        "aaCoding": null,
+        "aaAgentic": null,
+        "taskScores": {},
+        "scores": {
+          "top": 71.7,
+          "weekly": 93.17,
+          "leaderboard": 41.3,
+          "coding": 59,
+          "vision": 0,
+          "reasoning": 59,
+          "chat": 74,
+          "math": 0,
+          "instruction": 0,
+          "aider": 0
+        }
+      },
+      "raw": {
+        "id": "anthropic/claude-sonnet-5.6:batch",
+        "canonical_slug": "anthropic/claude-sonnet-5.6-20261221",
+        "hugging_face_id": null,
+        "is_open_weight": false,
+        "name": "Anthropic: Claude Sonnet 5.6 (batch)",
+        "created": 1797877358,
+        "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent...",
+        "context_length": 1000000,
+        "architecture": {
+          "modality": "text+image+file->text",
+          "input_modalities": [
+            "text",
+            "image",
+            "file"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "tokenizer": "Claude",
+          "instruct_type": null
+        },
+        "pricing": {
+          "prompt": "0.000001",
+          "completion": "0.000005",
+          "web_search": "0.01",
+          "input_cache_read": "0.00000005",
+          "input_cache_write": "0.00000125",
+          "input_cache_write_1h": "0.000002"
+        },
+        "top_provider": {
+          "context_length": 1000000,
+          "max_completion_tokens": 128000,
+          "is_moderated": true
+        },
+        "per_request_limits": null,
+        "supported_parameters": [
+          "include_reasoning",
+          "max_tokens",
+          "reasoning",
+          "reasoning_effort",
+          "response_format",
+          "stop",
+          "structured_outputs",
+          "tool_choice",
+          "tools",
+          "verbosity"
+        ],
+        "default_parameters": {},
+        "supported_voices": null,
+        "knowledge_cutoff": null,
+        "expiration_date": null,
+        "links": {
+          "details": "/api/v1/models/anthropic/claude-sonnet-5.6-20261221/endpoints"
+        },
+        "endpoints": [
+          "/api/v1/batches"
         ],
         "benchmarks": {
           "design_arena": [],
@@ -475,7 +849,7 @@
         "taskScores": {},
         "scores": {
           "top": 68.213,
-          "weekly": 92.157,
+          "weekly": 90.318,
           "leaderboard": 25.9,
           "coding": 37,
           "vision": 0,
@@ -648,7 +1022,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 67.32,
+          "weekly": 66.693,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -797,7 +1171,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 59.31,
+          "weekly": 58.683,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -991,7 +1365,7 @@
         "taskScores": {},
         "scores": {
           "top": 786.653,
-          "weekly": 77.035,
+          "weekly": 76.448,
           "leaderboard": 284.7,
           "coding": 31,
           "vision": 0,
@@ -1193,7 +1567,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 60.409,
+          "weekly": 59.865,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -1423,7 +1797,7 @@
         "taskScores": {},
         "scores": {
           "top": 830.593,
-          "weekly": 82.409,
+          "weekly": 81.865,
           "leaderboard": 314.86,
           "coding": 55,
           "vision": 0,
@@ -1704,7 +2078,7 @@
         "taskScores": {},
         "scores": {
           "top": 830.593,
-          "weekly": 83.914,
+          "weekly": 83.37,
           "leaderboard": 314.86,
           "coding": 55,
           "vision": 0,
@@ -1972,7 +2346,7 @@
         "taskScores": {},
         "scores": {
           "top": 817.053,
-          "weekly": 80.621,
+          "weekly": 80.228,
           "leaderboard": 299.3,
           "coding": 37,
           "vision": 0,
@@ -2223,7 +2597,7 @@
         "taskScores": {},
         "scores": {
           "top": 788.353,
-          "weekly": 80.526,
+          "weekly": 80.133,
           "leaderboard": 286.5,
           "coding": 33,
           "vision": 0,
@@ -2427,7 +2801,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 61.254,
+          "weekly": 60.884,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -2568,7 +2942,7 @@
         "taskScores": {},
         "scores": {
           "top": 38.103,
-          "weekly": 43.886,
+          "weekly": 43.629,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -2687,7 +3061,7 @@
         "taskScores": {},
         "scores": {
           "top": 22.526,
-          "weekly": 37.74,
+          "weekly": 37.488,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -2746,11 +3120,11 @@
       }
     },
     {
-      "id": "scaledown/toolcall-fast:free",
-      "slug": "scaledown-toolcall-fast-free",
+      "id": "scaledown/toolcall-fast",
+      "slug": "scaledown-toolcall-fast",
       "canonical_slug": "scaledown/toolcall-fast-20261215",
       "hugging_face_id": null,
-      "name": "ScaleDown: Toolcall Fast (free)",
+      "name": "ScaleDown: Toolcall Fast",
       "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
       "created": 1797356898,
       "context_length": 100000,
@@ -2763,10 +3137,10 @@
         ]
       },
       "pricing": {
-        "prompt": "0",
+        "prompt": "0.00000004",
         "completion": "0"
       },
-      "isFree": true,
+      "isFree": false,
       "topProvider": {
         "context_length": 100000,
         "max_completion_tokens": 90000,
@@ -2784,6 +3158,7 @@
         "instruct_type": null
       },
       "supported_parameters": [
+        "max_tokens",
         "tool_choice",
         "tools"
       ],
@@ -2799,7 +3174,7 @@
         "taskScores": {},
         "scores": {
           "top": 33,
-          "weekly": 43.735,
+          "weekly": 56.985,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -2811,11 +3186,11 @@
         }
       },
       "raw": {
-        "id": "scaledown/toolcall-fast:free",
+        "id": "scaledown/toolcall-fast",
         "canonical_slug": "scaledown/toolcall-fast-20261215",
         "hugging_face_id": null,
         "is_open_weight": false,
-        "name": "ScaleDown: Toolcall Fast (free)",
+        "name": "ScaleDown: Toolcall Fast",
         "created": 1797356898,
         "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
         "context_length": 100000,
@@ -2831,7 +3206,7 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0",
+          "prompt": "0.00000004",
           "completion": "0"
         },
         "top_provider": {
@@ -2841,6 +3216,7 @@
         },
         "per_request_limits": null,
         "supported_parameters": [
+          "max_tokens",
           "tool_choice",
           "tools"
         ],
@@ -2880,7 +3256,7 @@
       "pricing": {
         "prompt": "0.000000034",
         "completion": "0.00000046",
-        "input_cache_read": "0.000000009"
+        "input_cache_read": "0.000000012"
       },
       "isFree": false,
       "topProvider": {
@@ -3013,7 +3389,7 @@
         "taskScores": {},
         "scores": {
           "top": 798.859,
-          "weekly": 78.254,
+          "weekly": 78.061,
           "leaderboard": 293.275,
           "coding": 38,
           "vision": 0,
@@ -3048,7 +3424,7 @@
         "pricing": {
           "prompt": "0.000000034",
           "completion": "0.00000046",
-          "input_cache_read": "0.000000009"
+          "input_cache_read": "0.000000012"
         },
         "top_provider": {
           "context_length": 1048576,
@@ -3203,7 +3579,7 @@
       },
       "pricing": {
         "prompt": "0.000000045",
-        "completion": "0.000000194",
+        "completion": "0.000000174",
         "input_cache_read": "0.000000002"
       },
       "isFree": false,
@@ -3333,7 +3709,7 @@
         "taskScores": {},
         "scores": {
           "top": 798.859,
-          "weekly": 79.83,
+          "weekly": 79.827,
           "leaderboard": 293.275,
           "coding": 38,
           "vision": 0,
@@ -3367,7 +3743,7 @@
         },
         "pricing": {
           "prompt": "0.000000045",
-          "completion": "0.000000194",
+          "completion": "0.000000174",
           "input_cache_read": "0.000000002"
         },
         "top_provider": {
@@ -3645,7 +4021,7 @@
         "taskScores": {},
         "scores": {
           "top": 798.859,
-          "weekly": 75.272,
+          "weekly": 75.079,
           "leaderboard": 293.275,
           "coding": 38,
           "vision": 0,
@@ -3991,7 +4367,7 @@
         "taskScores": {},
         "scores": {
           "top": 859.625,
-          "weekly": 76.311,
+          "weekly": 76.19,
           "leaderboard": 328.962,
           "coding": 61,
           "vision": 0,
@@ -4379,7 +4755,7 @@
         "taskScores": {},
         "scores": {
           "top": 859.625,
-          "weekly": 77.816,
+          "weekly": 77.695,
           "leaderboard": 328.962,
           "coding": 61,
           "vision": 0,
@@ -4665,7 +5041,7 @@
         "taskScores": {},
         "scores": {
           "top": 800.313,
-          "weekly": 48.768,
+          "weekly": 48.681,
           "leaderboard": 275.9,
           "coding": 0,
           "vision": 0,
@@ -4857,7 +5233,7 @@
         "taskScores": {},
         "scores": {
           "top": 65.203,
-          "weekly": 76.202,
+          "weekly": 76.117,
           "leaderboard": 25.9,
           "coding": 37,
           "vision": 0,
@@ -5061,7 +5437,7 @@
         "taskScores": {},
         "scores": {
           "top": 61.303,
-          "weekly": 72.138,
+          "weekly": 72.081,
           "leaderboard": 16.8,
           "coding": 24,
           "vision": 0,
@@ -5272,7 +5648,7 @@
         "taskScores": {},
         "scores": {
           "top": 61.303,
-          "weekly": 71.679,
+          "weekly": 71.622,
           "leaderboard": 16.8,
           "coding": 24,
           "vision": 0,
@@ -5431,6 +5807,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -5478,7 +5855,7 @@
         "taskScores": {},
         "scores": {
           "top": 61.303,
-          "weekly": 71.742,
+          "weekly": 71.685,
           "leaderboard": 16.8,
           "coding": 24,
           "vision": 0,
@@ -5527,6 +5904,7 @@
           "include_reasoning",
           "logprobs",
           "max_tokens",
+          "parallel_tool_calls",
           "presence_penalty",
           "reasoning",
           "reasoning_effort",
@@ -5686,7 +6064,7 @@
         "taskScores": {},
         "scores": {
           "top": 67.003,
-          "weekly": 72.868,
+          "weekly": 72.814,
           "leaderboard": 30.1,
           "coding": 43,
           "vision": 0,
@@ -5858,7 +6236,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 52.023,
+          "weekly": 51.972,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -5997,7 +6375,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 52.017,
+          "weekly": 51.965,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -6265,7 +6643,7 @@
         "taskScores": {},
         "scores": {
           "top": 757.771,
-          "weekly": 69.411,
+          "weekly": 69.362,
           "leaderboard": 277.743,
           "coding": 37,
           "vision": 0,
@@ -6570,7 +6948,7 @@
         "taskScores": {},
         "scores": {
           "top": 64.603,
-          "weekly": 69.36,
+          "weekly": 69.313,
           "leaderboard": 24.5,
           "coding": 35,
           "vision": 0,
@@ -6691,8 +7069,8 @@
         ]
       },
       "pricing": {
-        "prompt": "0.000000403",
-        "completion": "0.000001225",
+        "prompt": "0.000000485",
+        "completion": "0.000001466",
         "input_cache_read": "0.000000015"
       },
       "isFree": false,
@@ -6763,7 +7141,7 @@
         "taskScores": {},
         "scores": {
           "top": 64.603,
-          "weekly": 71.312,
+          "weekly": 70.872,
           "leaderboard": 24.5,
           "coding": 35,
           "vision": 0,
@@ -6795,8 +7173,8 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.000000403",
-          "completion": "0.000001225",
+          "prompt": "0.000000485",
+          "completion": "0.000001466",
           "input_cache_read": "0.000000015"
         },
         "top_provider": {
@@ -6949,7 +7327,7 @@
         "taskScores": {},
         "scores": {
           "top": 64.603,
-          "weekly": 69.65,
+          "weekly": 69.603,
           "leaderboard": 24.5,
           "coding": 35,
           "vision": 0,
@@ -7102,7 +7480,7 @@
         "taskScores": {},
         "scores": {
           "top": 38,
-          "weekly": 39.846,
+          "weekly": 39.799,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -7235,7 +7613,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 51.369,
+          "weekly": 51.325,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -7408,7 +7786,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 51.993,
+          "weekly": 51.949,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -7581,7 +7959,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 53.409,
+          "weekly": 53.365,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -7748,7 +8126,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 51.331,
+          "weekly": 51.288,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -7960,7 +8338,7 @@
         "taskScores": {},
         "scores": {
           "top": 794.89,
-          "weekly": 69.754,
+          "weekly": 69.712,
           "leaderboard": 290.65,
           "coding": 36,
           "vision": 0,
@@ -8171,7 +8549,7 @@
         "taskScores": {},
         "scores": {
           "top": 49.588,
-          "weekly": 59.425,
+          "weekly": 59.391,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -8340,7 +8718,7 @@
         "taskScores": {},
         "scores": {
           "top": 43.093,
-          "weekly": 50.835,
+          "weekly": 50.804,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -8565,7 +8943,7 @@
         "taskScores": {},
         "scores": {
           "top": 705.473,
-          "weekly": 71.01,
+          "weekly": 70.978,
           "leaderboard": 251,
           "coding": 23,
           "vision": 0,
@@ -8788,7 +9166,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 56.713,
+          "weekly": 56.684,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -8969,7 +9347,7 @@
         "taskScores": {},
         "scores": {
           "top": 59.803,
-          "weekly": 69.54,
+          "weekly": 69.515,
           "leaderboard": 13.3,
           "coding": 19,
           "vision": 0,
@@ -9175,7 +9553,7 @@
         "taskScores": {},
         "scores": {
           "top": 56.793,
-          "weekly": 67.618,
+          "weekly": 67.592,
           "leaderboard": 13.3,
           "coding": 19,
           "vision": 0,
@@ -9358,7 +9736,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 55.242,
+          "weekly": 55.217,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -9510,7 +9888,7 @@
         "taskScores": {},
         "scores": {
           "top": 25.536,
-          "weekly": 34.818,
+          "weekly": 34.794,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -9772,7 +10150,7 @@
         "taskScores": {},
         "scores": {
           "top": 816.503,
-          "weekly": 74.565,
+          "weekly": 74.542,
           "leaderboard": 312.1,
           "coding": 59,
           "vision": 0,
@@ -10185,7 +10563,7 @@
         "taskScores": {},
         "scores": {
           "top": 816.503,
-          "weekly": 76.07,
+          "weekly": 76.047,
           "leaderboard": 312.1,
           "coding": 59,
           "vision": 0,
@@ -10465,7 +10843,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 48.788,
+          "weekly": 48.766,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -10627,7 +11005,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 50.293,
+          "weekly": 50.271,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -10805,7 +11183,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 48.788,
+          "weekly": 48.766,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -11005,7 +11383,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 50.293,
+          "weekly": 50.271,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -11183,7 +11561,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 51.798,
+          "weekly": 51.776,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -11345,7 +11723,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 53.304,
+          "weekly": 53.281,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -11523,7 +11901,7 @@
         "taskScores": {},
         "scores": {
           "top": 70.306,
-          "weekly": 73.398,
+          "weekly": 73.376,
           "leaderboard": 37.8,
           "coding": 54,
           "vision": 0,
@@ -11723,7 +12101,7 @@
         "taskScores": {},
         "scores": {
           "top": 70.306,
-          "weekly": 74.904,
+          "weekly": 74.881,
           "leaderboard": 37.8,
           "coding": 54,
           "vision": 0,
@@ -11963,7 +12341,7 @@
         "taskScores": {},
         "scores": {
           "top": 735.993,
-          "weekly": 68.203,
+          "weekly": 68.181,
           "leaderboard": 260.96,
           "coding": 22,
           "vision": 0,
@@ -12196,7 +12574,7 @@
         "taskScores": {},
         "scores": {
           "top": 65.7,
-          "weekly": 68.922,
+          "weekly": 68.902,
           "leaderboard": 27.3,
           "coding": 39,
           "vision": 0,
@@ -12396,7 +12774,7 @@
         "taskScores": {},
         "scores": {
           "top": 59.793,
-          "weekly": 68.184,
+          "weekly": 68.165,
           "leaderboard": 20.3,
           "coding": 29,
           "vision": 0,
@@ -12680,7 +13058,7 @@
         "taskScores": {},
         "scores": {
           "top": 791.761,
-          "weekly": 72.161,
+          "weekly": 72.143,
           "leaderboard": 297.785,
           "coding": 50,
           "vision": 0,
@@ -13072,7 +13450,7 @@
         "taskScores": {},
         "scores": {
           "top": 791.761,
-          "weekly": 73.666,
+          "weekly": 73.648,
           "leaderboard": 297.785,
           "coding": 50,
           "vision": 0,
@@ -13395,7 +13773,7 @@
         "taskScores": {},
         "scores": {
           "top": 744.091,
-          "weekly": 67.694,
+          "weekly": 67.677,
           "leaderboard": 268.06,
           "coding": 29,
           "vision": 0,
@@ -13593,7 +13971,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.051,
-          "weekly": 53.314,
+          "weekly": 53.297,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -13864,7 +14242,7 @@
         "taskScores": {},
         "scores": {
           "top": 810.274,
-          "weekly": 71.936,
+          "weekly": 71.919,
           "leaderboard": 307.471,
           "coding": 55,
           "vision": 0,
@@ -14269,7 +14647,7 @@
         "taskScores": {},
         "scores": {
           "top": 810.274,
-          "weekly": 73.441,
+          "weekly": 73.424,
           "leaderboard": 307.471,
           "coding": 55,
           "vision": 0,
@@ -14624,7 +15002,7 @@
         "taskScores": {},
         "scores": {
           "top": 802.41,
-          "weekly": 68.939,
+          "weekly": 68.923,
           "leaderboard": 288.657,
           "coding": 28,
           "vision": 0,
@@ -14926,7 +15304,7 @@
         "taskScores": {},
         "scores": {
           "top": 800.905,
-          "weekly": 67.434,
+          "weekly": 67.418,
           "leaderboard": 288.657,
           "coding": 28,
           "vision": 0,
@@ -15263,7 +15641,7 @@
         "taskScores": {},
         "scores": {
           "top": 843.488,
-          "weekly": 73.194,
+          "weekly": 73.177,
           "leaderboard": 323.723,
           "coding": 62,
           "vision": 0,
@@ -15638,7 +16016,7 @@
         "taskScores": {},
         "scores": {
           "top": 843.488,
-          "weekly": 74.699,
+          "weekly": 74.682,
           "leaderboard": 323.723,
           "coding": 62,
           "vision": 0,
@@ -15966,7 +16344,7 @@
         "taskScores": {},
         "scores": {
           "top": 791.378,
-          "weekly": 57.906,
+          "weekly": 57.89,
           "leaderboard": 268.1,
           "coding": 0,
           "vision": 0,
@@ -16207,7 +16585,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 59.448,
+          "weekly": 59.433,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -16401,7 +16779,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 50.179,
+          "weekly": 50.164,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -16569,7 +16947,7 @@
         "taskScores": {},
         "scores": {
           "top": 33.588,
-          "weekly": 39.529,
+          "weekly": 39.515,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -16715,7 +17093,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.09,
-          "weekly": 56.635,
+          "weekly": 56.62,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -16877,7 +17255,7 @@
         "taskScores": {},
         "scores": {
           "top": 55.505,
-          "weekly": 50.124,
+          "weekly": 50.11,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -17049,7 +17427,7 @@
         "taskScores": {},
         "scores": {
           "top": 55.505,
-          "weekly": 50.124,
+          "weekly": 50.109,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -17201,7 +17579,7 @@
         "taskScores": {},
         "scores": {
           "top": 33.588,
-          "weekly": 39.498,
+          "weekly": 39.484,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -17348,7 +17726,7 @@
         "taskScores": {},
         "scores": {
           "top": 41.588,
-          "weekly": 51.085,
+          "weekly": 51.072,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -17586,7 +17964,7 @@
         "taskScores": {},
         "scores": {
           "top": 739.836,
-          "weekly": 68.268,
+          "weekly": 68.255,
           "leaderboard": 268.267,
           "coding": 32,
           "vision": 0,
@@ -17847,7 +18225,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 55.653,
+          "weekly": 55.64,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -18011,7 +18389,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 55.475,
+          "weekly": 55.461,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -18172,7 +18550,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 57.588,
+          "weekly": 57.577,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -18342,7 +18720,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 49.862,
+          "weekly": 49.851,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -18504,7 +18882,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 52.42,
+          "weekly": 52.409,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -18673,7 +19051,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 53.925,
+          "weekly": 53.914,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -18858,7 +19236,7 @@
         "taskScores": {},
         "scores": {
           "top": 68.206,
-          "weekly": 71.22,
+          "weekly": 71.209,
           "leaderboard": 32.9,
           "coding": 47,
           "vision": 0,
@@ -19059,7 +19437,7 @@
         "taskScores": {},
         "scores": {
           "top": 68.206,
-          "weekly": 72.725,
+          "weekly": 72.714,
           "leaderboard": 32.9,
           "coding": 47,
           "vision": 0,
@@ -19388,7 +19766,7 @@
         "taskScores": {},
         "scores": {
           "top": 783.653,
-          "weekly": 68.604,
+          "weekly": 68.594,
           "leaderboard": 290.7,
           "coding": 43,
           "vision": 0,
@@ -19838,7 +20216,7 @@
         "taskScores": {},
         "scores": {
           "top": 783.653,
-          "weekly": 69.554,
+          "weekly": 69.543,
           "leaderboard": 290.7,
           "coding": 43,
           "vision": 0,
@@ -20273,7 +20651,7 @@
         "taskScores": {},
         "scores": {
           "top": 783.653,
-          "weekly": 66.527,
+          "weekly": 66.517,
           "leaderboard": 290.7,
           "coding": 43,
           "vision": 0,
@@ -20516,9 +20894,9 @@
         ]
       },
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000015"
+        "prompt": "0.000000075",
+        "completion": "0.0000003",
+        "input_cache_read": "0.0000000075"
       },
       "isFree": false,
       "topProvider": {
@@ -20593,7 +20971,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 56.737,
+          "weekly": 58.233,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -20627,9 +21005,9 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.00000015",
-          "completion": "0.0000006",
-          "input_cache_read": "0.000000015",
+          "prompt": "0.000000075",
+          "completion": "0.0000003",
+          "input_cache_read": "0.0000000075",
           "overrides": [
             {
               "utc_start": 1500,
@@ -20882,7 +21260,7 @@
         "taskScores": {},
         "scores": {
           "top": 767.525,
-          "weekly": 69.599,
+          "weekly": 69.59,
           "leaderboard": 277.744,
           "coding": 31,
           "vision": 0,
@@ -21218,7 +21596,7 @@
         "taskScores": {},
         "scores": {
           "top": 767.525,
-          "weekly": 72.147,
+          "weekly": 72.138,
           "leaderboard": 277.744,
           "coding": 31,
           "vision": 0,
@@ -21538,7 +21916,7 @@
         "taskScores": {},
         "scores": {
           "top": 767.525,
-          "weekly": 67.591,
+          "weekly": 67.582,
           "leaderboard": 277.744,
           "coding": 31,
           "vision": 0,
@@ -21777,7 +22155,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 53.285,
+          "weekly": 53.276,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -22022,7 +22400,7 @@
         "taskScores": {},
         "scores": {
           "top": 702.268,
-          "weekly": 63.453,
+          "weekly": 63.445,
           "leaderboard": 244.56,
           "coding": 15,
           "vision": 0,
@@ -22274,7 +22652,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 59.435,
+          "weekly": 59.427,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -22543,7 +22921,7 @@
         "taskScores": {},
         "scores": {
           "top": 722.536,
-          "weekly": 52.333,
+          "weekly": 52.325,
           "leaderboard": 243.067,
           "coding": 0,
           "vision": 0,
@@ -22920,7 +23298,7 @@
         "taskScores": {},
         "scores": {
           "top": 640.774,
-          "weekly": 62.271,
+          "weekly": 62.262,
           "leaderboard": 221.017,
           "coding": 13,
           "vision": 0,
@@ -23277,7 +23655,7 @@
         "taskScores": {},
         "scores": {
           "top": 640.671,
-          "weekly": 54.727,
+          "weekly": 54.719,
           "leaderboard": 221.017,
           "coding": 13,
           "vision": 0,
@@ -23526,7 +23904,7 @@
         "taskScores": {},
         "scores": {
           "top": 49.536,
-          "weekly": 56.616,
+          "weekly": 56.608,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -23809,7 +24187,7 @@
         "taskScores": {},
         "scores": {
           "top": 764.226,
-          "weekly": 49.089,
+          "weekly": 49.081,
           "leaderboard": 258.227,
           "coding": 0,
           "vision": 0,
@@ -24228,7 +24606,7 @@
         "taskScores": {},
         "scores": {
           "top": 764.226,
-          "weekly": 50.595,
+          "weekly": 50.586,
           "leaderboard": 258.227,
           "coding": 0,
           "vision": 0,
@@ -24502,7 +24880,7 @@
         "taskScores": {},
         "scores": {
           "top": 30,
-          "weekly": 44.977,
+          "weekly": 44.969,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -24619,7 +24997,7 @@
         "taskScores": {},
         "scores": {
           "top": 30,
-          "weekly": 44.977,
+          "weekly": 44.969,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -24879,7 +25257,7 @@
         "taskScores": {},
         "scores": {
           "top": 762.036,
-          "weekly": 65.065,
+          "weekly": 65.057,
           "leaderboard": 281.067,
           "coding": 40,
           "vision": 0,
@@ -25271,7 +25649,7 @@
         "taskScores": {},
         "scores": {
           "top": 743.619,
-          "weekly": 70.582,
+          "weekly": 70.575,
           "leaderboard": 270.862,
           "coding": 34,
           "vision": 0,
@@ -25657,7 +26035,7 @@
         "taskScores": {},
         "scores": {
           "top": 743.619,
-          "weekly": 72.087,
+          "weekly": 72.08,
           "leaderboard": 270.862,
           "coding": 34,
           "vision": 0,
@@ -25928,7 +26306,7 @@
         "taskScores": {},
         "scores": {
           "top": 48.082,
-          "weekly": 51.081,
+          "weekly": 51.074,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -26081,7 +26459,7 @@
         "taskScores": {},
         "scores": {
           "top": 48.082,
-          "weekly": 52.586,
+          "weekly": 52.579,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -26310,7 +26688,7 @@
         "taskScores": {},
         "scores": {
           "top": 765.303,
-          "weekly": 63.215,
+          "weekly": 63.208,
           "leaderboard": 272.8,
           "coding": 24,
           "vision": 0,
@@ -26559,7 +26937,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 58.394,
+          "weekly": 58.388,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -26725,7 +27103,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 50.336,
+          "weekly": 50.33,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -26894,7 +27272,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 51.842,
+          "weekly": 51.835,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -27192,7 +27570,7 @@
         "taskScores": {},
         "scores": {
           "top": 759.722,
-          "weekly": 50.336,
+          "weekly": 50.33,
           "leaderboard": 256.588,
           "coding": 0,
           "vision": 0,
@@ -27618,7 +27996,7 @@
         "taskScores": {},
         "scores": {
           "top": 759.722,
-          "weekly": 51.842,
+          "weekly": 51.835,
           "leaderboard": 256.588,
           "coding": 0,
           "vision": 0,
@@ -28041,7 +28419,7 @@
         "taskScores": {},
         "scores": {
           "top": 798.591,
-          "weekly": 71.121,
+          "weekly": 71.114,
           "leaderboard": 301.488,
           "coding": 52,
           "vision": 0,
@@ -28458,7 +28836,7 @@
         "taskScores": {},
         "scores": {
           "top": 798.591,
-          "weekly": 72.626,
+          "weekly": 72.62,
           "leaderboard": 301.488,
           "coding": 52,
           "vision": 0,
@@ -28755,7 +29133,7 @@
         "taskScores": {},
         "scores": {
           "top": 54,
-          "weekly": 49.165,
+          "weekly": 49.159,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -28911,7 +29289,7 @@
         "taskScores": {},
         "scores": {
           "top": 38.833,
-          "weekly": 48.581,
+          "weekly": 48.575,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -29068,7 +29446,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 49.367,
+          "weekly": 49.361,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -29226,7 +29604,7 @@
         "taskScores": {},
         "scores": {
           "top": 54,
-          "weekly": 51.429,
+          "weekly": 51.423,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -29388,7 +29766,7 @@
         "taskScores": {},
         "scores": {
           "top": 54,
-          "weekly": 49.62,
+          "weekly": 49.614,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -29540,7 +29918,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 54.026,
+          "weekly": 54.02,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -29679,7 +30057,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 50.866,
+          "weekly": 50.86,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -29844,7 +30222,7 @@
         "taskScores": {},
         "scores": {
           "top": 52.217,
-          "weekly": 56.749,
+          "weekly": 56.743,
           "leaderboard": 4.2,
           "coding": 6,
           "vision": 0,
@@ -30008,7 +30386,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 56.734,
+          "weekly": 56.729,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -30178,7 +30556,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 58.239,
+          "weekly": 58.234,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -30364,7 +30742,7 @@
         "taskScores": {},
         "scores": {
           "top": 61.306,
-          "weekly": 66.334,
+          "weekly": 66.329,
           "leaderboard": 16.8,
           "coding": 24,
           "vision": 0,
@@ -30572,7 +30950,7 @@
         "taskScores": {},
         "scores": {
           "top": 61.306,
-          "weekly": 67.839,
+          "weekly": 67.834,
           "leaderboard": 16.8,
           "coding": 24,
           "vision": 0,
@@ -30758,7 +31136,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 50.229,
+          "weekly": 50.224,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -30928,7 +31306,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 51.734,
+          "weekly": 51.729,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -31114,7 +31492,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 50.229,
+          "weekly": 50.224,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -31322,7 +31700,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 51.734,
+          "weekly": 51.729,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -31640,7 +32018,7 @@
         "taskScores": {},
         "scores": {
           "top": 810.972,
-          "weekly": 70.723,
+          "weekly": 70.717,
           "leaderboard": 307.762,
           "coding": 55,
           "vision": 0,
@@ -32057,7 +32435,7 @@
         "taskScores": {},
         "scores": {
           "top": 810.972,
-          "weekly": 72.228,
+          "weekly": 72.222,
           "leaderboard": 307.762,
           "coding": 55,
           "vision": 0,
@@ -32322,7 +32700,7 @@
         "taskScores": {},
         "scores": {
           "top": 30,
-          "weekly": 31.107,
+          "weekly": 31.102,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -32450,7 +32828,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 50.034,
+          "weekly": 50.028,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -32627,7 +33005,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 57.495,
+          "weekly": 57.49,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -32887,7 +33265,7 @@
         "taskScores": {},
         "scores": {
           "top": 786.003,
-          "weekly": 65.834,
+          "weekly": 65.828,
           "leaderboard": 282.1,
           "coding": 27,
           "vision": 0,
@@ -33240,7 +33618,7 @@
         "taskScores": {},
         "scores": {
           "top": 750.352,
-          "weekly": 64.694,
+          "weekly": 64.688,
           "leaderboard": 273.857,
           "coding": 34,
           "vision": 0,
@@ -33644,7 +34022,7 @@
         "taskScores": {},
         "scores": {
           "top": 750.352,
-          "weekly": 65.179,
+          "weekly": 65.173,
           "leaderboard": 273.857,
           "coding": 34,
           "vision": 0,
@@ -33931,7 +34309,7 @@
         "taskScores": {},
         "scores": {
           "top": 54,
-          "weekly": 56.64,
+          "weekly": 56.634,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -34087,7 +34465,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 56.77,
+          "weekly": 56.765,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -34247,7 +34625,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 54.519,
+          "weekly": 54.514,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -34350,9 +34728,9 @@
         ]
       },
       "pricing": {
-        "prompt": "0.00000055",
-        "completion": "0.000002",
-        "input_cache_read": "0.0000003"
+        "prompt": "0.00000054912",
+        "completion": "0.00000164736",
+        "input_cache_read": "0.000000017472"
       },
       "isFree": false,
       "topProvider": {
@@ -34406,7 +34784,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 53.481,
+          "weekly": 53.8,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -34442,9 +34820,9 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.00000055",
-          "completion": "0.000002",
-          "input_cache_read": "0.0000003"
+          "prompt": "0.00000054912",
+          "completion": "0.00000164736",
+          "input_cache_read": "0.000000017472"
         },
         "top_provider": {
           "context_length": 1048576,
@@ -34524,7 +34902,7 @@
       "pricing": {
         "prompt": "0.000000034",
         "completion": "0.00000046",
-        "input_cache_read": "0.000000009"
+        "input_cache_read": "0.000000012"
       },
       "isFree": false,
       "topProvider": {
@@ -34581,7 +34959,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 57.045,
+          "weekly": 57.04,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -34620,7 +34998,7 @@
         "pricing": {
           "prompt": "0.000000034",
           "completion": "0.00000046",
-          "input_cache_read": "0.000000009"
+          "input_cache_read": "0.000000012"
         },
         "top_provider": {
           "context_length": 1048576,
@@ -34752,7 +35130,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 54.064,
+          "weekly": 54.059,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -34911,7 +35289,7 @@
         "taskScores": {},
         "scores": {
           "top": 33.536,
-          "weekly": 47.205,
+          "weekly": 47.2,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -35050,7 +35428,7 @@
         "taskScores": {},
         "scores": {
           "top": 33.536,
-          "weekly": 46.245,
+          "weekly": 46.241,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -35193,7 +35571,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 47.068,
+          "weekly": 47.064,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -35362,7 +35740,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 50.079,
+          "weekly": 50.074,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -35529,7 +35907,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 51.584,
+          "weekly": 51.579,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -35697,7 +36075,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 56.584,
+          "weekly": 56.579,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -35867,7 +36245,7 @@
         "taskScores": {},
         "scores": {
           "top": 46,
-          "weekly": 41.751,
+          "weekly": 41.746,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -36024,7 +36402,7 @@
         "taskScores": {},
         "scores": {
           "top": 46,
-          "weekly": 44.955,
+          "weekly": 44.951,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -36205,7 +36583,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 56.172,
+          "weekly": 56.168,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -36410,7 +36788,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 58.954,
+          "weekly": 58.949,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -36604,7 +36982,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 46.505,
+          "weekly": 46.5,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -36804,7 +37182,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 48.01,
+          "weekly": 48.006,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -36982,7 +37360,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 46.505,
+          "weekly": 46.5,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -37144,7 +37522,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 48.01,
+          "weekly": 48.006,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -37310,7 +37688,7 @@
         "taskScores": {},
         "scores": {
           "top": 54,
-          "weekly": 50.869,
+          "weekly": 50.865,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -37474,7 +37852,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 52.071,
+          "weekly": 52.067,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -37777,7 +38155,7 @@
         "taskScores": {},
         "scores": {
           "top": 754.406,
-          "weekly": 51.671,
+          "weekly": 51.667,
           "leaderboard": 254.656,
           "coding": 0,
           "vision": 0,
@@ -38230,7 +38608,7 @@
         "taskScores": {},
         "scores": {
           "top": 724.797,
-          "weekly": 52.105,
+          "weekly": 52.101,
           "leaderboard": 243.889,
           "coding": 0,
           "vision": 0,
@@ -38685,7 +39063,7 @@
         "taskScores": {},
         "scores": {
           "top": 724.797,
-          "weekly": 53.61,
+          "weekly": 53.606,
           "leaderboard": 243.889,
           "coding": 0,
           "vision": 0,
@@ -39110,7 +39488,7 @@
         "taskScores": {},
         "scores": {
           "top": 785.72,
-          "weekly": 46.47,
+          "weekly": 46.466,
           "leaderboard": 266.08,
           "coding": 0,
           "vision": 0,
@@ -39513,7 +39891,7 @@
         "taskScores": {},
         "scores": {
           "top": 785.72,
-          "weekly": 47.976,
+          "weekly": 47.971,
           "leaderboard": 266.08,
           "coding": 0,
           "vision": 0,
@@ -39810,7 +40188,7 @@
         "taskScores": {},
         "scores": {
           "top": 49.588,
-          "weekly": 58.74,
+          "weekly": 58.736,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -39998,7 +40376,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 56.048,
+          "weekly": 56.044,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -40175,7 +40553,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 56.487,
+          "weekly": 56.483,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -40366,7 +40744,7 @@
         "taskScores": {},
         "scores": {
           "top": 54,
-          "weekly": 56.337,
+          "weekly": 56.333,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -40630,7 +41008,7 @@
         "taskScores": {},
         "scores": {
           "top": 758.753,
-          "weekly": 66.44,
+          "weekly": 66.437,
           "leaderboard": 271.6,
           "coding": 26,
           "vision": 0,
@@ -40969,7 +41347,7 @@
         "taskScores": {},
         "scores": {
           "top": 758.753,
-          "weekly": 70.901,
+          "weekly": 70.898,
           "leaderboard": 271.6,
           "coding": 26,
           "vision": 0,
@@ -41303,7 +41681,7 @@
         "taskScores": {},
         "scores": {
           "top": 758.753,
-          "weekly": 66.88,
+          "weekly": 66.876,
           "leaderboard": 271.6,
           "coding": 26,
           "vision": 0,
@@ -41553,7 +41931,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 55.568,
+          "weekly": 55.564,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -41698,7 +42076,7 @@
         "taskScores": {},
         "scores": {
           "top": 19.567,
-          "weekly": 40.516,
+          "weekly": 40.512,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -41818,7 +42196,7 @@
         "taskScores": {},
         "scores": {
           "top": 27.567,
-          "weekly": 45.403,
+          "weekly": 45.399,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -41960,7 +42338,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 51.412,
+          "weekly": 51.408,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -42128,7 +42506,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 48.724,
+          "weekly": 48.72,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -42198,7 +42576,7 @@
         },
         "supported_voices": null,
         "knowledge_cutoff": null,
-        "expiration_date": null,
+        "expiration_date": "2027-01-07",
         "links": {
           "details": "/api/v1/models/~z-ai/glm-latest/endpoints"
         },
@@ -42283,7 +42661,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 50.839,
+          "weekly": 50.836,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -42427,7 +42805,7 @@
         "taskScores": {},
         "scores": {
           "top": 27.567,
-          "weekly": 45.394,
+          "weekly": 45.39,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -42677,7 +43055,7 @@
         "taskScores": {},
         "scores": {
           "top": 739.149,
-          "weekly": 54.159,
+          "weekly": 54.156,
           "leaderboard": 249.108,
           "coding": 0,
           "vision": 0,
@@ -43067,7 +43445,7 @@
         "taskScores": {},
         "scores": {
           "top": 739.149,
-          "weekly": 54.3,
+          "weekly": 54.297,
           "leaderboard": 249.108,
           "coding": 0,
           "vision": 0,
@@ -43448,7 +43826,7 @@
         "taskScores": {},
         "scores": {
           "top": 739.149,
-          "weekly": 48.717,
+          "weekly": 48.714,
           "leaderboard": 249.108,
           "coding": 0,
           "vision": 0,
@@ -43514,7 +43892,7 @@
         },
         "supported_voices": null,
         "knowledge_cutoff": null,
-        "expiration_date": null,
+        "expiration_date": "2027-01-07",
         "links": {
           "details": "/api/v1/models/z-ai/glm-5.3-20260816/endpoints"
         },
@@ -43821,7 +44199,7 @@
         "taskScores": {},
         "scores": {
           "top": 739.149,
-          "weekly": 50.833,
+          "weekly": 50.829,
           "leaderboard": 249.108,
           "coding": 0,
           "vision": 0,
@@ -44114,7 +44492,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.051,
-          "weekly": 53.658,
+          "weekly": 53.654,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -44328,7 +44706,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 53.512,
+          "weekly": 53.509,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -44466,7 +44844,7 @@
       "isFree": false,
       "topProvider": {
         "context_length": 262144,
-        "max_completion_tokens": 65536,
+        "max_completion_tokens": 235929,
         "is_moderated": true
       },
       "architecture": {
@@ -44487,6 +44865,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "reasoning_effort",
@@ -44534,7 +44913,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 54.631,
+          "weekly": 54.628,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -44574,7 +44953,7 @@
         },
         "top_provider": {
           "context_length": 262144,
-          "max_completion_tokens": 65536,
+          "max_completion_tokens": 235929,
           "is_moderated": true
         },
         "per_request_limits": null,
@@ -44583,6 +44962,7 @@
           "include_reasoning",
           "logprobs",
           "max_tokens",
+          "parallel_tool_calls",
           "presence_penalty",
           "reasoning",
           "reasoning_effort",
@@ -44859,7 +45239,7 @@
         "taskScores": {},
         "scores": {
           "top": 721.079,
-          "weekly": 51.91,
+          "weekly": 51.907,
           "leaderboard": 242.537,
           "coding": 0,
           "vision": 0,
@@ -45296,7 +45676,7 @@
         "taskScores": {},
         "scores": {
           "top": 721.079,
-          "weekly": 53.415,
+          "weekly": 53.412,
           "leaderboard": 242.537,
           "coding": 0,
           "vision": 0,
@@ -45586,7 +45966,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 52.781,
+          "weekly": 52.778,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -45751,7 +46131,7 @@
         "taskScores": {},
         "scores": {
           "top": 54,
-          "weekly": 50.652,
+          "weekly": 50.648,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -45880,9 +46260,9 @@
         ]
       },
       "pricing": {
-        "prompt": "0.00000055",
-        "completion": "0.000002",
-        "input_cache_read": "0.0000003"
+        "prompt": "0.00000054912",
+        "completion": "0.00000164736",
+        "input_cache_read": "0.000000017472"
       },
       "isFree": false,
       "topProvider": {
@@ -45955,7 +46335,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 53.134,
+          "weekly": 53.455,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -45987,9 +46367,9 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.00000055",
-          "completion": "0.000002",
-          "input_cache_read": "0.0000003"
+          "prompt": "0.00000054912",
+          "completion": "0.00000164736",
+          "input_cache_read": "0.000000017472"
         },
         "top_provider": {
           "context_length": 1048576,
@@ -46280,7 +46660,7 @@
         "taskScores": {},
         "scores": {
           "top": 727.675,
-          "weekly": 50.651,
+          "weekly": 50.648,
           "leaderboard": 245.52,
           "coding": 0,
           "vision": 0,
@@ -46731,7 +47111,7 @@
         "taskScores": {},
         "scores": {
           "top": 727.675,
-          "weekly": 51.136,
+          "weekly": 51.133,
           "leaderboard": 245.52,
           "coding": 0,
           "vision": 0,
@@ -47057,7 +47437,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 59.673,
+          "weekly": 59.669,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -47236,7 +47616,7 @@
         "taskScores": {},
         "scores": {
           "top": 46,
-          "weekly": 42.652,
+          "weekly": 42.649,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -47447,7 +47827,7 @@
         "taskScores": {},
         "scores": {
           "top": 684.862,
-          "weekly": 55.774,
+          "weekly": 55.771,
           "leaderboard": 229.914,
           "coding": 0,
           "vision": 0,
@@ -47769,7 +48149,7 @@
         "taskScores": {},
         "scores": {
           "top": 649.925,
-          "weekly": 56.662,
+          "weekly": 56.659,
           "leaderboard": 221.85,
           "coding": 6,
           "vision": 0,
@@ -48144,7 +48524,7 @@
         "taskScores": {},
         "scores": {
           "top": 649.925,
-          "weekly": 57.147,
+          "weekly": 57.143,
           "leaderboard": 221.85,
           "coding": 6,
           "vision": 0,
@@ -48544,7 +48924,7 @@
         "taskScores": {},
         "scores": {
           "top": 712.829,
-          "weekly": 51.408,
+          "weekly": 51.405,
           "leaderboard": 239.537,
           "coding": 0,
           "vision": 0,
@@ -48841,7 +49221,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 58.177,
+          "weekly": 58.174,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -49086,7 +49466,7 @@
         "taskScores": {},
         "scores": {
           "top": 709.015,
-          "weekly": 58.165,
+          "weekly": 58.162,
           "leaderboard": 238.15,
           "coding": 0,
           "vision": 0,
@@ -49400,7 +49780,7 @@
         "taskScores": {},
         "scores": {
           "top": 709.015,
-          "weekly": 58.65,
+          "weekly": 58.647,
           "leaderboard": 238.15,
           "coding": 0,
           "vision": 0,
@@ -49653,7 +50033,7 @@
         "taskScores": {},
         "scores": {
           "top": 44.598,
-          "weekly": 47.976,
+          "weekly": 47.973,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -49861,7 +50241,7 @@
         "taskScores": {},
         "scores": {
           "top": 44.598,
-          "weekly": 48.46,
+          "weekly": 48.457,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -50044,7 +50424,7 @@
         "taskScores": {},
         "scores": {
           "top": 54,
-          "weekly": 59.021,
+          "weekly": 59.018,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -50351,7 +50731,7 @@
         "taskScores": {},
         "scores": {
           "top": 758.839,
-          "weekly": 47.632,
+          "weekly": 47.629,
           "leaderboard": 256.305,
           "coding": 0,
           "vision": 0,
@@ -50780,7 +51160,7 @@
         "taskScores": {},
         "scores": {
           "top": 758.839,
-          "weekly": 49.137,
+          "weekly": 49.135,
           "leaderboard": 256.305,
           "coding": 0,
           "vision": 0,
@@ -51002,192 +51382,6 @@
       }
     },
     {
-      "id": "inclusionai/ling-3.0-flash",
-      "slug": "inclusionai-ling-3-0-flash",
-      "canonical_slug": "inclusionai/ling-3.0-flash-20260723",
-      "hugging_face_id": "inclusionAI/Ling-3.0-flash",
-      "name": "inclusionAI: Ling 3.0 Flash",
-      "description": "*Ling-3.0-flash* is a *124B-parameter Mixture-of-Experts (MoE) model*, with approximately *5.1B parameters activated per token*. The model is designed with *token efficiency and production-scale agentic inference* as key priorities, enabling developers...",
-      "created": 1784818580,
-      "context_length": 262144,
-      "modality": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "pricing": {
-        "prompt": "0.000000021",
-        "completion": "0.000000063",
-        "input_cache_read": "0.0000000042"
-      },
-      "isFree": false,
-      "topProvider": {
-        "context_length": 262144,
-        "max_completion_tokens": 32768,
-        "is_moderated": false
-      },
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "benchmarks": {
-        "design_arena": [],
-        "artificial_analysis": {
-          "intelligence_index": null,
-          "coding_index": null,
-          "agentic_index": null,
-          "finance_and_accounting_index": null,
-          "strategy_and_ops_index": null,
-          "legal_index": null,
-          "healthcare_and_medical_index": null,
-          "engineering_index": null,
-          "economics_index": null,
-          "cyber_index": null,
-          "openness_index": 44,
-          "multilingual_index": null,
-          "decision_index": null,
-          "coding_agent_index": null
-        }
-      },
-      "knowledge_cutoff": null,
-      "rank": {
-        "arenaElo": null,
-        "arenaBestRank": null,
-        "arenaBestCategory": null,
-        "arenaBestRankValue": null,
-        "aaIntelligence": null,
-        "aaCoding": null,
-        "aaAgentic": null,
-        "taskScores": {},
-        "scores": {
-          "top": 51.093,
-          "weekly": 60.389,
-          "leaderboard": 0,
-          "coding": 0,
-          "vision": 0,
-          "reasoning": 0,
-          "chat": 15,
-          "math": 0,
-          "instruction": 0,
-          "aider": 0
-        }
-      },
-      "raw": {
-        "id": "inclusionai/ling-3.0-flash",
-        "canonical_slug": "inclusionai/ling-3.0-flash-20260723",
-        "hugging_face_id": "inclusionAI/Ling-3.0-flash",
-        "is_open_weight": true,
-        "name": "inclusionAI: Ling 3.0 Flash",
-        "created": 1784818580,
-        "description": "*Ling-3.0-flash* is a *124B-parameter Mixture-of-Experts (MoE) model*, with approximately *5.1B parameters activated per token*. The model is designed with *token efficiency and production-scale agentic inference* as key priorities, enabling developers...",
-        "context_length": 262144,
-        "architecture": {
-          "modality": "text->text",
-          "input_modalities": [
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ],
-          "tokenizer": "Other",
-          "instruct_type": null
-        },
-        "pricing": {
-          "prompt": "0.000000021",
-          "completion": "0.000000063",
-          "input_cache_read": "0.0000000042"
-        },
-        "top_provider": {
-          "context_length": 262144,
-          "max_completion_tokens": 32768,
-          "is_moderated": false
-        },
-        "per_request_limits": null,
-        "supported_parameters": [
-          "frequency_penalty",
-          "include_reasoning",
-          "logprobs",
-          "max_tokens",
-          "presence_penalty",
-          "reasoning",
-          "response_format",
-          "seed",
-          "stop",
-          "structured_outputs",
-          "temperature",
-          "tool_choice",
-          "tools",
-          "top_k",
-          "top_logprobs",
-          "top_p"
-        ],
-        "default_parameters": {},
-        "supported_voices": null,
-        "knowledge_cutoff": null,
-        "expiration_date": null,
-        "links": {
-          "details": "/api/v1/models/inclusionai/ling-3.0-flash-20260723/endpoints"
-        },
-        "endpoints": [
-          "/api/v1/chat/completions",
-          "/api/v1/completions",
-          "/api/v1/messages",
-          "/api/v1/responses"
-        ],
-        "benchmarks": {
-          "design_arena": [],
-          "artificial_analysis": {
-            "intelligence_index": null,
-            "coding_index": null,
-            "agentic_index": null,
-            "finance_and_accounting_index": null,
-            "strategy_and_ops_index": null,
-            "legal_index": null,
-            "healthcare_and_medical_index": null,
-            "engineering_index": null,
-            "economics_index": null,
-            "cyber_index": null,
-            "openness_index": 44,
-            "multilingual_index": null,
-            "decision_index": null,
-            "coding_agent_index": null
-          }
-        },
-        "reasoning": {
-          "mandatory": false,
-          "default_enabled": true
-        }
-      }
-    },
-    {
       "id": "google/gemini-3.6-flash",
       "slug": "google-gemini-3-6-flash",
       "canonical_slug": "google/gemini-3.6-flash-20260721",
@@ -51391,7 +51585,7 @@
         "taskScores": {},
         "scores": {
           "top": 698.947,
-          "weekly": 51.73,
+          "weekly": 51.727,
           "leaderboard": 234.489,
           "coding": 0,
           "vision": 0,
@@ -51822,7 +52016,7 @@
         "taskScores": {},
         "scores": {
           "top": 698.947,
-          "weekly": 53.235,
+          "weekly": 53.232,
           "leaderboard": 234.489,
           "coding": 0,
           "vision": 0,
@@ -52139,7 +52333,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 52.76,
+          "weekly": 52.758,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -52347,7 +52541,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 54.265,
+          "weekly": 54.263,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -52608,7 +52802,7 @@
         "taskScores": {},
         "scores": {
           "top": 682.881,
-          "weekly": 45.009,
+          "weekly": 45.006,
           "leaderboard": 231.556,
           "coding": 0,
           "vision": 0,
@@ -52866,7 +53060,7 @@
         "taskScores": {},
         "scores": {
           "top": 55.505,
-          "weekly": 48.464,
+          "weekly": 48.462,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -53191,7 +53385,7 @@
         "taskScores": {},
         "scores": {
           "top": 749.193,
-          "weekly": 48.929,
+          "weekly": 48.926,
           "leaderboard": 252.76,
           "coding": 0,
           "vision": 0,
@@ -53686,7 +53880,7 @@
         "taskScores": {},
         "scores": {
           "top": 749.193,
-          "weekly": 49.282,
+          "weekly": 49.279,
           "leaderboard": 252.76,
           "coding": 0,
           "vision": 0,
@@ -54174,7 +54368,7 @@
         "taskScores": {},
         "scores": {
           "top": 749.193,
-          "weekly": 49.687,
+          "weekly": 49.685,
           "leaderboard": 252.76,
           "coding": 0,
           "vision": 0,
@@ -54644,7 +54838,7 @@
         "taskScores": {},
         "scores": {
           "top": 697.575,
-          "weekly": 51.26,
+          "weekly": 51.258,
           "leaderboard": 233.99,
           "coding": 0,
           "vision": 0,
@@ -54942,7 +55136,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 54.185,
+          "weekly": 54.182,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -55112,7 +55306,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 55.69,
+          "weekly": 55.687,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -55279,7 +55473,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 54.185,
+          "weekly": 54.182,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -55449,7 +55643,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 55.69,
+          "weekly": 55.687,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -55616,7 +55810,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 49.185,
+          "weekly": 49.182,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -55786,7 +55980,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 50.69,
+          "weekly": 50.687,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -55953,7 +56147,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 49.185,
+          "weekly": 49.182,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -56123,7 +56317,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 50.69,
+          "weekly": 50.687,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -56290,7 +56484,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 47.195,
+          "weekly": 47.192,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -56460,7 +56654,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 48.7,
+          "weekly": 48.698,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -56627,7 +56821,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 47.195,
+          "weekly": 47.192,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -56797,7 +56991,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 48.7,
+          "weekly": 48.698,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -57109,7 +57303,7 @@
         "taskScores": {},
         "scores": {
           "top": 709.14,
-          "weekly": 50.395,
+          "weekly": 50.392,
           "leaderboard": 238.78,
           "coding": 0,
           "vision": 0,
@@ -57417,7 +57611,7 @@
         "taskScores": {},
         "scores": {
           "top": 52.495,
-          "weekly": 50.395,
+          "weekly": 50.392,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -57581,7 +57775,7 @@
         "taskScores": {},
         "scores": {
           "top": 49.588,
-          "weekly": 53.293,
+          "weekly": 53.291,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -57712,7 +57906,7 @@
         "taskScores": {},
         "scores": {
           "top": 49.588,
-          "weekly": 50.133,
+          "weekly": 50.131,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -57994,7 +58188,7 @@
         "taskScores": {},
         "scores": {
           "top": 704.705,
-          "weekly": 49.467,
+          "weekly": 49.465,
           "leaderboard": 236.62,
           "coding": 0,
           "vision": 0,
@@ -58290,7 +58484,7 @@
         "taskScores": {},
         "scores": {
           "top": 40.082,
-          "weekly": 47.647,
+          "weekly": 47.645,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -58437,7 +58631,7 @@
         "taskScores": {},
         "scores": {
           "top": 40.082,
-          "weekly": 49.152,
+          "weekly": 49.15,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -58578,7 +58772,7 @@
         "taskScores": {},
         "scores": {
           "top": 46,
-          "weekly": 41.105,
+          "weekly": 41.103,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -58736,7 +58930,7 @@
         "taskScores": {},
         "scores": {
           "top": 41.588,
-          "weekly": 46.072,
+          "weekly": 46.07,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -58888,7 +59082,7 @@
         "taskScores": {},
         "scores": {
           "top": 49.588,
-          "weekly": 49.062,
+          "weekly": 49.06,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -59197,7 +59391,7 @@
         "taskScores": {},
         "scores": {
           "top": 710.485,
-          "weekly": 52.371,
+          "weekly": 52.369,
           "leaderboard": 238.684,
           "coding": 0,
           "vision": 0,
@@ -59497,7 +59691,7 @@
         "taskScores": {},
         "scores": {
           "top": 30,
-          "weekly": 30.264,
+          "weekly": 30.262,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -59768,7 +59962,7 @@
         "taskScores": {},
         "scores": {
           "top": 695.83,
-          "weekly": 51.683,
+          "weekly": 51.681,
           "leaderboard": 234.45,
           "coding": 0,
           "vision": 0,
@@ -60059,7 +60253,7 @@
         "taskScores": {},
         "scores": {
           "top": 54,
-          "weekly": 46.343,
+          "weekly": 46.341,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -60347,7 +60541,7 @@
         "taskScores": {},
         "scores": {
           "top": 754.822,
-          "weekly": 45.857,
+          "weekly": 45.855,
           "leaderboard": 254.844,
           "coding": 0,
           "vision": 0,
@@ -60740,7 +60934,7 @@
         "taskScores": {},
         "scores": {
           "top": 669.643,
-          "weekly": 53.841,
+          "weekly": 53.84,
           "leaderboard": 224.927,
           "coding": 0,
           "vision": 0,
@@ -61092,7 +61286,7 @@
         "taskScores": {},
         "scores": {
           "top": 664.55,
-          "weekly": 42.217,
+          "weekly": 42.215,
           "leaderboard": 224.927,
           "coding": 0,
           "vision": 0,
@@ -61434,7 +61628,7 @@
         "taskScores": {},
         "scores": {
           "top": 718.171,
-          "weekly": 53.698,
+          "weekly": 53.696,
           "leaderboard": 241.517,
           "coding": 0,
           "vision": 0,
@@ -61770,7 +61964,7 @@
         "taskScores": {},
         "scores": {
           "top": 715.264,
-          "weekly": 54.415,
+          "weekly": 54.413,
           "leaderboard": 241.517,
           "coding": 0,
           "vision": 0,
@@ -62163,7 +62357,7 @@
         "taskScores": {},
         "scores": {
           "top": 701.25,
-          "weekly": 53.825,
+          "weekly": 53.823,
           "leaderboard": 235.326,
           "coding": 0,
           "vision": 0,
@@ -62632,7 +62826,7 @@
         "taskScores": {},
         "scores": {
           "top": 699.745,
-          "weekly": 54.49,
+          "weekly": 54.488,
           "leaderboard": 235.326,
           "coding": 0,
           "vision": 0,
@@ -63044,7 +63238,7 @@
         "taskScores": {},
         "scores": {
           "top": 649.487,
-          "weekly": 54.039,
+          "weekly": 54.037,
           "leaderboard": 217.617,
           "coding": 0,
           "vision": 0,
@@ -63486,7 +63680,7 @@
         "taskScores": {},
         "scores": {
           "top": 720.71,
-          "weekly": 47.301,
+          "weekly": 47.299,
           "leaderboard": 242.44,
           "coding": 0,
           "vision": 0,
@@ -63960,7 +64154,7 @@
         "taskScores": {},
         "scores": {
           "top": 702.884,
-          "weekly": 50.805,
+          "weekly": 50.803,
           "leaderboard": 235.958,
           "coding": 0,
           "vision": 0,
@@ -64437,7 +64631,7 @@
         "taskScores": {},
         "scores": {
           "top": 700.903,
-          "weekly": 49.544,
+          "weekly": 49.542,
           "leaderboard": 235.2,
           "coding": 0,
           "vision": 0,
@@ -64967,7 +65161,7 @@
         "taskScores": {},
         "scores": {
           "top": 700.903,
-          "weekly": 51.049,
+          "weekly": 51.047,
           "leaderboard": 235.2,
           "coding": 0,
           "vision": 0,
@@ -65306,7 +65500,7 @@
         "taskScores": {},
         "scores": {
           "top": 30.577,
-          "weekly": 41.533,
+          "weekly": 41.531,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -65459,7 +65653,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 53.385,
+          "weekly": 53.383,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -65632,7 +65826,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 54.89,
+          "weekly": 54.888,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -65790,7 +65984,7 @@
         "taskScores": {},
         "scores": {
           "top": 44.01,
-          "weekly": 40.872,
+          "weekly": 40.87,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -66113,7 +66307,7 @@
         "taskScores": {},
         "scores": {
           "top": 625.89,
-          "weekly": 51.703,
+          "weekly": 51.702,
           "leaderboard": 207.96,
           "coding": 0,
           "vision": 0,
@@ -66641,7 +66835,7 @@
         "taskScores": {},
         "scores": {
           "top": 625.89,
-          "weekly": 52.188,
+          "weekly": 52.186,
           "leaderboard": 207.96,
           "coding": 0,
           "vision": 0,
@@ -67006,7 +67200,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 49.801,
+          "weekly": 49.8,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -67202,7 +67396,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 51.306,
+          "weekly": 51.305,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -67392,7 +67586,7 @@
         "taskScores": {},
         "scores": {
           "top": 43.041,
-          "weekly": 42.059,
+          "weekly": 42.058,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -67560,7 +67754,7 @@
         "taskScores": {},
         "scores": {
           "top": 54,
-          "weekly": 55.67,
+          "weekly": 55.669,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -67728,7 +67922,7 @@
         "taskScores": {},
         "scores": {
           "top": 52.01,
-          "weekly": 50.96,
+          "weekly": 50.959,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -67897,7 +68091,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 47.66,
+          "weekly": 47.659,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -68075,7 +68269,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 48.528,
+          "weekly": 48.527,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -68253,7 +68447,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 49.286,
+          "weekly": 49.285,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -68426,7 +68620,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 49.79,
+          "weekly": 49.788,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -68596,7 +68790,7 @@
         "taskScores": {},
         "scores": {
           "top": 54,
-          "weekly": 49.165,
+          "weekly": 49.164,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -68759,7 +68953,7 @@
         "taskScores": {},
         "scores": {
           "top": 54,
-          "weekly": 52.948,
+          "weekly": 52.946,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -68920,7 +69114,7 @@
         "taskScores": {},
         "scores": {
           "top": 54,
-          "weekly": 53.968,
+          "weekly": 53.967,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -69059,6 +69253,7 @@
         "max_completion_tokens",
         "max_tokens",
         "min_p",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -69104,7 +69299,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 54.516,
+          "weekly": 54.514,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -69156,6 +69351,7 @@
           "max_completion_tokens",
           "max_tokens",
           "min_p",
+          "parallel_tool_calls",
           "presence_penalty",
           "reasoning",
           "repetition_penalty",
@@ -69307,7 +69503,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 51.747,
+          "weekly": 51.745,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -69510,7 +69706,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 51.933,
+          "weekly": 51.932,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -69683,7 +69879,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 42.938,
+          "weekly": 42.937,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -69995,7 +70191,7 @@
         "taskScores": {},
         "scores": {
           "top": 694.149,
-          "weekly": 46.829,
+          "weekly": 46.828,
           "leaderboard": 232.743,
           "coding": 0,
           "vision": 0,
@@ -70264,9 +70460,9 @@
         ]
       },
       "pricing": {
-        "prompt": "0.000000888188",
-        "completion": "0.0000015082",
-        "input_cache_read": "0.0000002"
+        "prompt": "0.00000069135",
+        "completion": "0.0000015451",
+        "input_cache_read": "0.00000021"
       },
       "isFree": false,
       "topProvider": {
@@ -70418,7 +70614,7 @@
         "taskScores": {},
         "scores": {
           "top": 685.653,
-          "weekly": 52.649,
+          "weekly": 52.798,
           "leaderboard": 229.655,
           "coding": 0,
           "vision": 0,
@@ -70450,9 +70646,9 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.000000888188",
-          "completion": "0.0000015082",
-          "input_cache_read": "0.0000002"
+          "prompt": "0.00000069135",
+          "completion": "0.0000015451",
+          "input_cache_read": "0.00000021"
         },
         "top_provider": {
           "context_length": 1048576,
@@ -70759,7 +70955,7 @@
         "taskScores": {},
         "scores": {
           "top": 694.097,
-          "weekly": 57.39,
+          "weekly": 57.389,
           "leaderboard": 232.725,
           "coding": 0,
           "vision": 0,
@@ -70993,7 +71189,7 @@
         "taskScores": {},
         "scores": {
           "top": 43.173,
-          "weekly": 41.73,
+          "weekly": 41.728,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -71155,7 +71351,7 @@
         "taskScores": {},
         "scores": {
           "top": 54,
-          "weekly": 47.637,
+          "weekly": 47.636,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -71320,7 +71516,7 @@
         "taskScores": {},
         "scores": {
           "top": 55.505,
-          "weekly": 48.031,
+          "weekly": 48.03,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -71658,7 +71854,7 @@
         "taskScores": {},
         "scores": {
           "top": 710.693,
-          "weekly": 51.492,
+          "weekly": 51.49,
           "leaderboard": 239.855,
           "coding": 0,
           "vision": 0,
@@ -71992,7 +72188,7 @@
         "taskScores": {},
         "scores": {
           "top": 54,
-          "weekly": 47.134,
+          "weekly": 47.133,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -72098,14 +72294,14 @@
         ]
       },
       "pricing": {
-        "prompt": "0.000000966",
-        "completion": "0.000003036",
-        "input_cache_read": "0.0000001794"
+        "prompt": "0.00000125",
+        "completion": "0.000004",
+        "input_cache_read": "0.0000002"
       },
       "isFree": false,
       "topProvider": {
-        "context_length": 200000,
-        "max_completion_tokens": 128000,
+        "context_length": 202752,
+        "max_completion_tokens": 65535,
         "is_moderated": false
       },
       "architecture": {
@@ -72331,7 +72527,7 @@
         "taskScores": {},
         "scores": {
           "top": 718.663,
-          "weekly": 51.477,
+          "weekly": 50.886,
           "leaderboard": 242.948,
           "coding": 0,
           "vision": 0,
@@ -72363,13 +72559,13 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.000000966",
-          "completion": "0.000003036",
-          "input_cache_read": "0.0000001794"
+          "prompt": "0.00000125",
+          "completion": "0.000004",
+          "input_cache_read": "0.0000002"
         },
         "top_provider": {
-          "context_length": 200000,
-          "max_completion_tokens": 128000,
+          "context_length": 202752,
+          "max_completion_tokens": 65535,
           "is_moderated": false
         },
         "per_request_limits": null,
@@ -72850,7 +73046,7 @@
         "taskScores": {},
         "scores": {
           "top": 718.641,
-          "weekly": 50.887,
+          "weekly": 50.886,
           "leaderboard": 242.948,
           "coding": 0,
           "vision": 0,
@@ -73138,9 +73334,9 @@
         ]
       },
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.000000225",
-        "input_cache_read": "0.0000000375"
+        "prompt": "0.00000006375",
+        "completion": "0.00000019125",
+        "input_cache_read": "0.000000031875"
       },
       "isFree": false,
       "topProvider": {
@@ -73215,7 +73411,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 57.089,
+          "weekly": 57.44,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -73249,9 +73445,9 @@
           "instruct_type": null
         },
         "pricing": {
-          "prompt": "0.000000075",
-          "completion": "0.000000225",
-          "input_cache_read": "0.0000000375"
+          "prompt": "0.00000006375",
+          "completion": "0.00000019125",
+          "input_cache_read": "0.000000031875"
         },
         "top_provider": {
           "context_length": 262144,
@@ -73408,7 +73604,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 47.969,
+          "weekly": 47.968,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -73552,6 +73748,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -73597,7 +73794,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 58.608,
+          "weekly": 58.607,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -73646,6 +73843,7 @@
           "include_reasoning",
           "logprobs",
           "max_tokens",
+          "parallel_tool_calls",
           "presence_penalty",
           "reasoning",
           "repetition_penalty",
@@ -73797,7 +73995,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 55.581,
+          "weekly": 55.579,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -73991,7 +74189,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 47.966,
+          "weekly": 47.965,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -74138,6 +74336,7 @@
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "parallel_tool_calls",
         "presence_penalty",
         "reasoning",
         "repetition_penalty",
@@ -74184,7 +74383,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 56.505,
+          "weekly": 56.504,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -74233,6 +74432,7 @@
           "include_reasoning",
           "logprobs",
           "max_tokens",
+          "parallel_tool_calls",
           "presence_penalty",
           "reasoning",
           "repetition_penalty",
@@ -74454,7 +74654,7 @@
         "taskScores": {},
         "scores": {
           "top": 686.454,
-          "weekly": 52.686,
+          "weekly": 52.685,
           "leaderboard": 229.983,
           "coding": 0,
           "vision": 0,
@@ -74854,7 +75054,7 @@
         "taskScores": {},
         "scores": {
           "top": 682.668,
-          "weekly": 50.888,
+          "weekly": 50.887,
           "leaderboard": 229.867,
           "coding": 0,
           "vision": 0,
@@ -75153,7 +75353,7 @@
         "taskScores": {},
         "scores": {
           "top": 47.505,
-          "weekly": 45.595,
+          "weekly": 45.593,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -75438,7 +75638,7 @@
         "taskScores": {},
         "scores": {
           "top": 688.084,
-          "weekly": 51.595,
+          "weekly": 51.593,
           "leaderboard": 230.029,
           "coding": 0,
           "vision": 0,
@@ -75711,7 +75911,7 @@
         "taskScores": {},
         "scores": {
           "top": 38.103,
-          "weekly": 35.957,
+          "weekly": 35.956,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -75846,7 +76046,7 @@
         "taskScores": {},
         "scores": {
           "top": 38.103,
-          "weekly": 35.957,
+          "weekly": 35.956,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -75988,7 +76188,7 @@
         "taskScores": {},
         "scores": {
           "top": 29.072,
-          "weekly": 45.924,
+          "weekly": 45.923,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -76222,7 +76422,7 @@
         "taskScores": {},
         "scores": {
           "top": 690.808,
-          "weekly": 46.521,
+          "weekly": 46.52,
           "leaderboard": 235.76,
           "coding": 0,
           "vision": 0,
@@ -76456,7 +76656,7 @@
         "taskScores": {},
         "scores": {
           "top": 52.01,
-          "weekly": 53.612,
+          "weekly": 53.611,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -76634,7 +76834,7 @@
         "taskScores": {},
         "scores": {
           "top": 52.01,
-          "weekly": 50.818,
+          "weekly": 50.817,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -76833,7 +77033,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 55.042,
+          "weekly": 55.041,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -77030,7 +77230,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 56.547,
+          "weekly": 56.546,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -77225,7 +77425,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 56.018,
+          "weekly": 56.017,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -77406,7 +77606,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 52.638,
+          "weekly": 52.636,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -77599,7 +77799,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 57.787,
+          "weekly": 57.786,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -77775,7 +77975,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.106,
-          "weekly": 42.773,
+          "weekly": 42.772,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -78032,7 +78232,7 @@
         "taskScores": {},
         "scores": {
           "top": 682.629,
-          "weekly": 48.169,
+          "weekly": 48.168,
           "leaderboard": 228.554,
           "coding": 0,
           "vision": 0,
@@ -78360,7 +78560,7 @@
         "taskScores": {},
         "scores": {
           "top": 639.99,
-          "weekly": 53.161,
+          "weekly": 53.16,
           "leaderboard": 213.05,
           "coding": 0,
           "vision": 0,
@@ -78587,7 +78787,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 55.869,
+          "weekly": 55.868,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -78771,7 +78971,7 @@
         "taskScores": {},
         "scores": {
           "top": 762.599,
-          "weekly": 45.643,
+          "weekly": 45.642,
           "leaderboard": 262.733,
           "coding": 0,
           "vision": 0,
@@ -78980,7 +79180,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 54.806,
+          "weekly": 54.804,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -79183,7 +79383,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 52.08,
+          "weekly": 52.078,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -79384,7 +79584,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 52.745,
+          "weekly": 52.744,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -79582,7 +79782,7 @@
         "taskScores": {},
         "scores": {
           "top": 51.093,
-          "weekly": 52.515,
+          "weekly": 52.514,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -79757,7 +79957,7 @@
         "taskScores": {},
         "scores": {
           "top": 54,
-          "weekly": 56.802,
+          "weekly": 56.801,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -79911,7 +80111,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 48.63,
+          "weekly": 48.629,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -80176,7 +80376,7 @@
         "taskScores": {},
         "scores": {
           "top": 653.922,
-          "weekly": 48.372,
+          "weekly": 48.371,
           "leaderboard": 218.877,
           "coding": 0,
           "vision": 0,
@@ -80423,7 +80623,7 @@
         "taskScores": {},
         "scores": {
           "top": 49.588,
-          "weekly": 52.455,
+          "weekly": 52.454,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -80766,7 +80966,7 @@
         "taskScores": {},
         "scores": {
           "top": 683.259,
-          "weekly": 48.613,
+          "weekly": 48.612,
           "leaderboard": 228.784,
           "coding": 0,
           "vision": 0,
@@ -81335,7 +81535,7 @@
         "taskScores": {},
         "scores": {
           "top": 683.259,
-          "weekly": 50.118,
+          "weekly": 50.117,
           "leaderboard": 228.784,
           "coding": 0,
           "vision": 0,
@@ -81818,7 +82018,7 @@
         "taskScores": {},
         "scores": {
           "top": 725.55,
-          "weekly": 48.062,
+          "weekly": 48.061,
           "leaderboard": 244.2,
           "coding": 0,
           "vision": 0,
@@ -82157,7 +82357,7 @@
         "taskScores": {},
         "scores": {
           "top": 675.706,
-          "weekly": 53.035,
+          "weekly": 53.034,
           "leaderboard": 226.075,
           "coding": 0,
           "vision": 0,
@@ -82452,7 +82652,7 @@
         "taskScores": {},
         "scores": {
           "top": 692,
-          "weekly": 51.646,
+          "weekly": 51.645,
           "leaderboard": 233.057,
           "coding": 0,
           "vision": 0,
@@ -82744,7 +82944,7 @@
         "taskScores": {},
         "scores": {
           "top": 696.768,
-          "weekly": 53.445,
+          "weekly": 53.444,
           "leaderboard": 235.886,
           "coding": 0,
           "vision": 0,
@@ -83074,7 +83274,7 @@
         "taskScores": {},
         "scores": {
           "top": 697.272,
-          "weekly": 52.316,
+          "weekly": 52.315,
           "leaderboard": 235.169,
           "coding": 0,
           "vision": 0,
@@ -83479,7 +83679,7 @@
         "taskScores": {},
         "scores": {
           "top": 706.041,
-          "weekly": 46.919,
+          "weekly": 46.918,
           "leaderboard": 237.106,
           "coding": 0,
           "vision": 0,
@@ -83797,7 +83997,7 @@
         "taskScores": {},
         "scores": {
           "top": 43.093,
-          "weekly": 48.484,
+          "weekly": 48.483,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -83971,7 +84171,7 @@
         "taskScores": {},
         "scores": {
           "top": 50.505,
-          "weekly": 47.79,
+          "weekly": 47.789,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -84236,7 +84436,7 @@
         "taskScores": {},
         "scores": {
           "top": 698.4,
-          "weekly": 51.501,
+          "weekly": 51.5,
           "leaderboard": 235.385,
           "coding": 0,
           "vision": 0,
@@ -84489,7 +84689,7 @@
         "taskScores": {},
         "scores": {
           "top": 30.085,
-          "weekly": 32.171,
+          "weekly": 32.17,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -84626,7 +84826,7 @@
         "taskScores": {},
         "scores": {
           "top": 41.536,
-          "weekly": 42.781,
+          "weekly": 42.78,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -84779,7 +84979,7 @@
         "taskScores": {},
         "scores": {
           "top": 41.536,
-          "weekly": 45.879,
+          "weekly": 45.878,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -84999,7 +85199,7 @@
         "taskScores": {},
         "scores": {
           "top": 677.138,
-          "weekly": 55.948,
+          "weekly": 55.947,
           "leaderboard": 228.2,
           "coding": 0,
           "vision": 0,
@@ -85257,7 +85457,7 @@
         "taskScores": {},
         "scores": {
           "top": 649.42,
-          "weekly": 48.266,
+          "weekly": 48.265,
           "leaderboard": 217.24,
           "coding": 0,
           "vision": 0,
@@ -85554,7 +85754,7 @@
         "taskScores": {},
         "scores": {
           "top": 682.806,
-          "weekly": 52.537,
+          "weekly": 52.536,
           "leaderboard": 229.917,
           "coding": 0,
           "vision": 0,
@@ -86500,195 +86700,6 @@
       }
     },
     {
-      "id": "nvidia/nemotron-3-nano-30b-a3b",
-      "slug": "nvidia-nemotron-3-nano-30b-a3b",
-      "canonical_slug": "nvidia/nemotron-3-nano-30b-a3b",
-      "hugging_face_id": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
-      "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
-      "description": "NVIDIA Nemotron 3 Nano 30B A3B is a small language MoE model with highest compute efficiency and accuracy for developers to build specialized agentic AI systems. The model is fully...",
-      "created": 1765731275,
-      "context_length": 262144,
-      "modality": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "pricing": {
-        "prompt": "0.00000006",
-        "completion": "0.00000024",
-        "input_cache_read": "0.000000012"
-      },
-      "isFree": false,
-      "topProvider": {
-        "context_length": 262144,
-        "max_completion_tokens": 235929,
-        "is_moderated": false
-      },
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ],
-      "benchmarks": {
-        "design_arena": [],
-        "artificial_analysis": {
-          "intelligence_index": null,
-          "coding_index": null,
-          "agentic_index": null,
-          "finance_and_accounting_index": null,
-          "strategy_and_ops_index": null,
-          "legal_index": null,
-          "healthcare_and_medical_index": null,
-          "engineering_index": null,
-          "economics_index": null,
-          "cyber_index": null,
-          "openness_index": 83,
-          "multilingual_index": 61,
-          "decision_index": null,
-          "coding_agent_index": null
-        }
-      },
-      "knowledge_cutoff": null,
-      "rank": {
-        "arenaElo": null,
-        "arenaBestRank": null,
-        "arenaBestCategory": null,
-        "arenaBestRankValue": null,
-        "aaIntelligence": null,
-        "aaCoding": null,
-        "aaAgentic": null,
-        "taskScores": {},
-        "scores": {
-          "top": 51.093,
-          "weekly": 56.798,
-          "leaderboard": 0,
-          "coding": 0,
-          "vision": 0,
-          "reasoning": 0,
-          "chat": 15,
-          "math": 0,
-          "instruction": 0,
-          "aider": 0
-        }
-      },
-      "raw": {
-        "id": "nvidia/nemotron-3-nano-30b-a3b",
-        "canonical_slug": "nvidia/nemotron-3-nano-30b-a3b",
-        "hugging_face_id": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
-        "is_open_weight": true,
-        "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
-        "created": 1765731275,
-        "description": "NVIDIA Nemotron 3 Nano 30B A3B is a small language MoE model with highest compute efficiency and accuracy for developers to build specialized agentic AI systems. The model is fully...",
-        "context_length": 262144,
-        "architecture": {
-          "modality": "text->text",
-          "input_modalities": [
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ],
-          "tokenizer": "Other",
-          "instruct_type": null
-        },
-        "pricing": {
-          "prompt": "0.00000006",
-          "completion": "0.00000024",
-          "input_cache_read": "0.000000012"
-        },
-        "top_provider": {
-          "context_length": 262144,
-          "max_completion_tokens": 235929,
-          "is_moderated": false
-        },
-        "per_request_limits": null,
-        "supported_parameters": [
-          "frequency_penalty",
-          "include_reasoning",
-          "logit_bias",
-          "max_tokens",
-          "presence_penalty",
-          "reasoning",
-          "repetition_penalty",
-          "response_format",
-          "seed",
-          "stop",
-          "structured_outputs",
-          "temperature",
-          "tool_choice",
-          "tools",
-          "top_k",
-          "top_p"
-        ],
-        "default_parameters": {
-          "temperature": null,
-          "top_p": null,
-          "frequency_penalty": null
-        },
-        "supported_voices": null,
-        "knowledge_cutoff": null,
-        "expiration_date": null,
-        "links": {
-          "details": "/api/v1/models/nvidia/nemotron-3-nano-30b-a3b/endpoints"
-        },
-        "endpoints": [
-          "/api/v1/chat/completions",
-          "/api/v1/completions",
-          "/api/v1/messages",
-          "/api/v1/responses"
-        ],
-        "benchmarks": {
-          "design_arena": [],
-          "artificial_analysis": {
-            "intelligence_index": null,
-            "coding_index": null,
-            "agentic_index": null,
-            "finance_and_accounting_index": null,
-            "strategy_and_ops_index": null,
-            "legal_index": null,
-            "healthcare_and_medical_index": null,
-            "engineering_index": null,
-            "economics_index": null,
-            "cyber_index": null,
-            "openness_index": 83,
-            "multilingual_index": 61,
-            "decision_index": null,
-            "coding_agent_index": null
-          }
-        },
-        "reasoning": {
-          "mandatory": false
-        }
-      }
-    },
-    {
       "id": "openai/gpt-5.2-pro",
       "slug": "openai-gpt-5-2-pro",
       "canonical_slug": "openai/gpt-5.2-pro-20251211",
@@ -86753,7 +86764,7 @@
         "taskScores": {},
         "scores": {
           "top": 52.01,
-          "weekly": 42.793,
+          "weekly": 42.792,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -87015,7 +87026,7 @@
         "taskScores": {},
         "scores": {
           "top": 671.226,
-          "weekly": 48.189,
+          "weekly": 48.188,
           "leaderboard": 225.169,
           "coding": 0,
           "vision": 0,
@@ -87277,7 +87288,7 @@
         "taskScores": {},
         "scores": {
           "top": 43.041,
-          "weekly": 45.161,
+          "weekly": 45.16,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -87431,7 +87442,7 @@
         "taskScores": {},
         "scores": {
           "top": 41.588,
-          "weekly": 47.775,
+          "weekly": 47.774,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -87591,7 +87602,7 @@
         "taskScores": {},
         "scores": {
           "top": 52.01,
-          "weekly": 48.907,
+          "weekly": 48.906,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -87744,7 +87755,7 @@
         "taskScores": {},
         "scores": {
           "top": 46,
-          "weekly": 45.716,
+          "weekly": 45.715,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -87935,7 +87946,7 @@
         "taskScores": {},
         "scores": {
           "top": 612.48,
-          "weekly": 50.148,
+          "weekly": 50.147,
           "leaderboard": 207.05,
           "coding": 0,
           "vision": 0,
@@ -88172,7 +88183,7 @@
         "taskScores": {},
         "scores": {
           "top": 607.668,
-          "weekly": 50.773,
+          "weekly": 50.772,
           "leaderboard": 205.3,
           "coding": 0,
           "vision": 0,
@@ -88409,7 +88420,7 @@
         "taskScores": {},
         "scores": {
           "top": 607.668,
-          "weekly": 52.278,
+          "weekly": 52.277,
           "leaderboard": 205.3,
           "coding": 0,
           "vision": 0,
@@ -88643,7 +88654,7 @@
         "taskScores": {},
         "scores": {
           "top": 579.9,
-          "weekly": 51.653,
+          "weekly": 51.652,
           "leaderboard": 195.75,
           "coding": 0,
           "vision": 0,
@@ -88910,7 +88921,7 @@
         "taskScores": {},
         "scores": {
           "top": 643.349,
-          "weekly": 46.652,
+          "weekly": 46.651,
           "leaderboard": 218.275,
           "coding": 0,
           "vision": 0,
@@ -89206,7 +89217,7 @@
         "taskScores": {},
         "scores": {
           "top": 643.349,
-          "weekly": 48.157,
+          "weekly": 48.156,
           "leaderboard": 218.275,
           "coding": 0,
           "vision": 0,
@@ -90120,7 +90131,7 @@
         "taskScores": {},
         "scores": {
           "top": 748.757,
-          "weekly": 42.404,
+          "weekly": 42.403,
           "leaderboard": 257.7,
           "coding": 0,
           "vision": 0,
@@ -90380,7 +90391,7 @@
         "taskScores": {},
         "scores": {
           "top": 681.76,
-          "weekly": 48.866,
+          "weekly": 48.865,
           "leaderboard": 229,
           "coding": 0,
           "vision": 0,
@@ -90688,7 +90699,7 @@
         "taskScores": {},
         "scores": {
           "top": 681.623,
-          "weekly": 48.866,
+          "weekly": 48.865,
           "leaderboard": 228.95,
           "coding": 0,
           "vision": 0,
@@ -90991,7 +91002,7 @@
         "taskScores": {},
         "scores": {
           "top": 634.185,
-          "weekly": 52.361,
+          "weekly": 52.36,
           "leaderboard": 211.7,
           "coding": 0,
           "vision": 0,
@@ -91361,7 +91372,7 @@
         "taskScores": {},
         "scores": {
           "top": 38.577,
-          "weekly": 50.085,
+          "weekly": 50.084,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -92164,7 +92175,7 @@
         "taskScores": {},
         "scores": {
           "top": 702.127,
-          "weekly": 39.82,
+          "weekly": 39.819,
           "leaderboard": 244.2,
           "coding": 0,
           "vision": 0,
@@ -92353,7 +92364,7 @@
         "taskScores": {},
         "scores": {
           "top": 43.093,
-          "weekly": 48.679,
+          "weekly": 48.678,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -92620,7 +92631,7 @@
         "taskScores": {},
         "scores": {
           "top": 671.185,
-          "weekly": 52.054,
+          "weekly": 52.053,
           "leaderboard": 225.691,
           "coding": 0,
           "vision": 0,
@@ -92968,7 +92979,7 @@
         "taskScores": {},
         "scores": {
           "top": 680.95,
-          "weekly": 47.766,
+          "weekly": 47.765,
           "leaderboard": 227.982,
           "coding": 0,
           "vision": 0,
@@ -93626,7 +93637,7 @@
         "taskScores": {},
         "scores": {
           "top": 27.041,
-          "weekly": 34.426,
+          "weekly": 34.425,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -94226,7 +94237,7 @@
         "taskScores": {},
         "scores": {
           "top": 46,
-          "weekly": 47.682,
+          "weekly": 47.681,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -94500,191 +94511,6 @@
             "decision_index": null,
             "coding_agent_index": null
           }
-        }
-      }
-    },
-    {
-      "id": "nousresearch/hermes-4-405b",
-      "slug": "nousresearch-hermes-4-405b",
-      "canonical_slug": "nousresearch/hermes-4-405b",
-      "hugging_face_id": "NousResearch/Hermes-4-405B",
-      "name": "Nous: Hermes 4 405B",
-      "description": "Hermes 4 is a large-scale reasoning model built on Meta-Llama-3.1-405B and released by Nous Research. It introduces a hybrid reasoning mode, where the model can choose to deliberate internally with...",
-      "created": 1756235463,
-      "context_length": 131072,
-      "modality": {
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.000003",
-        "input_cache_read": "0.0000002"
-      },
-      "isFree": false,
-      "topProvider": {
-        "context_length": 131072,
-        "max_completion_tokens": 117964,
-        "is_moderated": false
-      },
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logit_bias",
-        "logprobs",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "benchmarks": {
-        "design_arena": [],
-        "artificial_analysis": {
-          "intelligence_index": null,
-          "coding_index": null,
-          "agentic_index": null,
-          "finance_and_accounting_index": null,
-          "strategy_and_ops_index": null,
-          "legal_index": null,
-          "healthcare_and_medical_index": null,
-          "engineering_index": null,
-          "economics_index": null,
-          "cyber_index": null,
-          "openness_index": 47,
-          "multilingual_index": null,
-          "decision_index": null,
-          "coding_agent_index": null
-        }
-      },
-      "knowledge_cutoff": "2024-08-31",
-      "rank": {
-        "arenaElo": null,
-        "arenaBestRank": null,
-        "arenaBestCategory": null,
-        "arenaBestRankValue": null,
-        "aaIntelligence": null,
-        "aaCoding": null,
-        "aaAgentic": null,
-        "taskScores": {},
-        "scores": {
-          "top": 41.588,
-          "weekly": 44.979,
-          "leaderboard": 0,
-          "coding": 0,
-          "vision": 0,
-          "reasoning": 0,
-          "chat": 10,
-          "math": 0,
-          "instruction": 0,
-          "aider": 0
-        }
-      },
-      "raw": {
-        "id": "nousresearch/hermes-4-405b",
-        "canonical_slug": "nousresearch/hermes-4-405b",
-        "hugging_face_id": "NousResearch/Hermes-4-405B",
-        "is_open_weight": true,
-        "name": "Nous: Hermes 4 405B",
-        "created": 1756235463,
-        "description": "Hermes 4 is a large-scale reasoning model built on Meta-Llama-3.1-405B and released by Nous Research. It introduces a hybrid reasoning mode, where the model can choose to deliberate internally with...",
-        "context_length": 131072,
-        "architecture": {
-          "modality": "text->text",
-          "input_modalities": [
-            "text"
-          ],
-          "output_modalities": [
-            "text"
-          ],
-          "tokenizer": "Other",
-          "instruct_type": null
-        },
-        "pricing": {
-          "prompt": "0.000001",
-          "completion": "0.000003",
-          "input_cache_read": "0.0000002"
-        },
-        "top_provider": {
-          "context_length": 131072,
-          "max_completion_tokens": 117964,
-          "is_moderated": false
-        },
-        "per_request_limits": null,
-        "supported_parameters": [
-          "frequency_penalty",
-          "include_reasoning",
-          "logit_bias",
-          "logprobs",
-          "max_tokens",
-          "presence_penalty",
-          "reasoning",
-          "repetition_penalty",
-          "response_format",
-          "seed",
-          "stop",
-          "structured_outputs",
-          "temperature",
-          "top_k",
-          "top_logprobs",
-          "top_p"
-        ],
-        "default_parameters": {},
-        "supported_voices": null,
-        "knowledge_cutoff": "2024-08-31",
-        "expiration_date": null,
-        "links": {
-          "details": "/api/v1/models/nousresearch/hermes-4-405b/endpoints"
-        },
-        "endpoints": [
-          "/api/v1/chat/completions",
-          "/api/v1/completions",
-          "/api/v1/messages",
-          "/api/v1/responses"
-        ],
-        "benchmarks": {
-          "design_arena": [],
-          "artificial_analysis": {
-            "intelligence_index": null,
-            "coding_index": null,
-            "agentic_index": null,
-            "finance_and_accounting_index": null,
-            "strategy_and_ops_index": null,
-            "legal_index": null,
-            "healthcare_and_medical_index": null,
-            "engineering_index": null,
-            "economics_index": null,
-            "cyber_index": null,
-            "openness_index": 47,
-            "multilingual_index": null,
-            "decision_index": null,
-            "coding_agent_index": null
-          }
-        },
-        "reasoning": {
-          "mandatory": false
         }
       }
     },
@@ -95688,7 +95514,7 @@
         "taskScores": {},
         "scores": {
           "top": 622.36,
-          "weekly": 55.695,
+          "weekly": 55.694,
           "leaderboard": 207.4,
           "coding": 0,
           "vision": 0,
@@ -96264,7 +96090,7 @@
         "taskScores": {},
         "scores": {
           "top": 568.879,
-          "weekly": 57.863,
+          "weekly": 57.862,
           "leaderboard": 188.833,
           "coding": 0,
           "vision": 0,
@@ -96519,7 +96345,7 @@
         "taskScores": {},
         "scores": {
           "top": 555.038,
-          "weekly": 57.938,
+          "weekly": 57.937,
           "leaderboard": 183.8,
           "coding": 0,
           "vision": 0,
@@ -96749,7 +96575,7 @@
         "taskScores": {},
         "scores": {
           "top": 555.038,
-          "weekly": 58.291,
+          "weekly": 58.29,
           "leaderboard": 183.8,
           "coding": 0,
           "vision": 0,
@@ -96995,7 +96821,7 @@
         "taskScores": {},
         "scores": {
           "top": 680.093,
-          "weekly": 38.187,
+          "weekly": 38.186,
           "leaderboard": 231.85,
           "coding": 0,
           "vision": 0,
@@ -97250,7 +97076,7 @@
         "taskScores": {},
         "scores": {
           "top": 591.391,
-          "weekly": 47.557,
+          "weekly": 47.556,
           "leaderboard": 199.4,
           "coding": 0,
           "vision": 0,
@@ -97482,7 +97308,7 @@
         "taskScores": {},
         "scores": {
           "top": 591.391,
-          "weekly": 49.062,
+          "weekly": 49.061,
           "leaderboard": 199.4,
           "coding": 0,
           "vision": 0,
@@ -97702,7 +97528,7 @@
         "taskScores": {},
         "scores": {
           "top": 636.543,
-          "weekly": 48.576,
+          "weekly": 48.575,
           "leaderboard": 215.8,
           "coding": 0,
           "vision": 0,
@@ -98749,7 +98575,7 @@
         "taskScores": {},
         "scores": {
           "top": 54.103,
-          "weekly": 55.444,
+          "weekly": 55.443,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -98987,7 +98813,7 @@
         "taskScores": {},
         "scores": {
           "top": 591.993,
-          "weekly": 48.072,
+          "weekly": 48.071,
           "leaderboard": 199.6,
           "coding": 0,
           "vision": 0,
@@ -99185,7 +99011,7 @@
         "taskScores": {},
         "scores": {
           "top": 33.536,
-          "weekly": 43.22,
+          "weekly": 43.219,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -99453,7 +99279,7 @@
         "taskScores": {},
         "scores": {
           "top": 35.093,
-          "weekly": 39.683,
+          "weekly": 39.682,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -99706,7 +99532,7 @@
         "taskScores": {},
         "scores": {
           "top": 35.093,
-          "weekly": 40.414,
+          "weekly": 40.413,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -100557,7 +100383,7 @@
         "taskScores": {},
         "scores": {
           "top": 26.072,
-          "weekly": 38.054,
+          "weekly": 38.053,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -100928,7 +100754,7 @@
         "taskScores": {},
         "scores": {
           "top": 47.062,
-          "weekly": 56.053,
+          "weekly": 56.052,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -101086,7 +100912,7 @@
         },
         "scores": {
           "top": 49.588,
-          "weekly": 56.053,
+          "weekly": 56.052,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -101284,7 +101110,7 @@
         },
         "scores": {
           "top": 600.959,
-          "weekly": 42.819,
+          "weekly": 42.818,
           "leaderboard": 201.767,
           "coding": 0,
           "vision": 0,
@@ -101749,7 +101575,7 @@
         },
         "scores": {
           "top": 557.143,
-          "weekly": 49.324,
+          "weekly": 49.323,
           "leaderboard": 185.833,
           "coding": 0,
           "vision": 0,
@@ -102258,7 +102084,7 @@
         "taskScores": {},
         "scores": {
           "top": 474.917,
-          "weekly": 43.799,
+          "weekly": 43.798,
           "leaderboard": 159.76,
           "coding": 0,
           "vision": 0,
@@ -102452,7 +102278,7 @@
         "taskScores": {},
         "scores": {
           "top": 42.072,
-          "weekly": 47.312,
+          "weekly": 47.311,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -102594,7 +102420,7 @@
         "taskScores": {},
         "scores": {
           "top": 33.536,
-          "weekly": 42.004,
+          "weekly": 42.003,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -103118,7 +102944,7 @@
         "taskScores": {},
         "scores": {
           "top": 43.041,
-          "weekly": 42.301,
+          "weekly": 42.3,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -103291,7 +103117,7 @@
         "taskScores": {},
         "scores": {
           "top": 32.082,
-          "weekly": 44.399,
+          "weekly": 44.398,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -103411,12 +103237,13 @@
       },
       "pricing": {
         "prompt": "0.00000008",
-        "completion": "0.00000016"
+        "completion": "0.00000045",
+        "input_cache_read": "0.00000004"
       },
       "isFree": false,
       "topProvider": {
         "context_length": 131072,
-        "max_completion_tokens": 16384,
+        "max_completion_tokens": 117964,
         "is_moderated": false
       },
       "architecture": {
@@ -103486,7 +103313,7 @@
         },
         "scores": {
           "top": 41.588,
-          "weekly": 50.882,
+          "weekly": 49.162,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -103520,11 +103347,12 @@
         },
         "pricing": {
           "prompt": "0.00000008",
-          "completion": "0.00000016"
+          "completion": "0.00000045",
+          "input_cache_read": "0.00000004"
         },
         "top_provider": {
           "context_length": 131072,
-          "max_completion_tokens": 16384,
+          "max_completion_tokens": 117964,
           "is_moderated": false
         },
         "per_request_limits": null,
@@ -104176,7 +104004,7 @@
         "taskScores": {},
         "scores": {
           "top": 22.577,
-          "weekly": 33.848,
+          "weekly": 33.847,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -104448,7 +104276,7 @@
         "taskScores": {},
         "scores": {
           "top": 46,
-          "weekly": 47.661,
+          "weekly": 47.66,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -105288,7 +105116,7 @@
         "taskScores": {},
         "scores": {
           "top": 41.536,
-          "weekly": 51.337,
+          "weekly": 51.336,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -105447,7 +105275,7 @@
         "taskScores": {},
         "scores": {
           "top": 41.588,
-          "weekly": 46.996,
+          "weekly": 46.995,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -106401,7 +106229,7 @@
         "taskScores": {},
         "scores": {
           "top": 30.051,
-          "weekly": 36.157,
+          "weekly": 36.156,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -106686,7 +106514,7 @@
         },
         "scores": {
           "top": 38.577,
-          "weekly": 48.229,
+          "weekly": 48.228,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -106823,7 +106651,7 @@
         "taskScores": {},
         "scores": {
           "top": 41.536,
-          "weekly": 48.243,
+          "weekly": 48.242,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -106957,7 +106785,7 @@
         "taskScores": {},
         "scores": {
           "top": 41.536,
-          "weekly": 42.134,
+          "weekly": 42.133,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -107093,7 +106921,7 @@
         "taskScores": {},
         "scores": {
           "top": 27.567,
-          "weekly": 46.835,
+          "weekly": 46.834,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -107238,7 +107066,7 @@
         "taskScores": {},
         "scores": {
           "top": 41.536,
-          "weekly": 42.117,
+          "weekly": 42.116,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -107375,7 +107203,7 @@
         "taskScores": {},
         "scores": {
           "top": 33.588,
-          "weekly": 40.8,
+          "weekly": 40.799,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -107529,7 +107357,7 @@
         "taskScores": {},
         "scores": {
           "top": 41.588,
-          "weekly": 52.022,
+          "weekly": 52.021,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -107843,7 +107671,7 @@
         "taskScores": {},
         "scores": {
           "top": 41.536,
-          "weekly": 48.213,
+          "weekly": 48.212,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
@@ -107993,7 +107821,7 @@
         "taskScores": {},
         "scores": {
           "top": 41.536,
-          "weekly": 48.213,
+          "weekly": 48.212,
           "leaderboard": 0,
           "coding": 0,
           "vision": 0,
